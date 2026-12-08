@@ -1,0 +1,15 @@
+{
+  "model": "Random forest",
+  "n_trials": 50,
+  "n_pruned": 0,
+  "best_trial": 42,
+  "best_val_MAE": 0.3415027961837337,
+  "best_params": {
+    "representation": "lag",
+    "n_estimators": 350,
+    "max_depth": 24,
+    "min_samples_leaf": 3,
+    "max_features": 0.3
+  },
+  "wall_s": 59.42731200001435
+}

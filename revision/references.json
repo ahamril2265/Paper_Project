@@ -1,0 +1,143 @@
+{
+ "_note": "Every DOI below was resolved against Crossref (DataCite for the dataset) on 2026-12-03. Entries marked verify=false have no DOI and were NOT checked online; their page numbers come from memory and must be checked before submission. Author lists for kong2019 and wang2019pinball expanded from Crossref (IJ-AI: list all authors up to six). Months come from revision/template/crossref_authors.json. murray2017 (Crossref) and refit2016 (DataCite) added and resolved on 2026-12-08.",
+ "hebrail2006": {
+  "text": "G. Hebrail and A. Berard, \"Individual household electric power consumption,\" UCI Machine Learning Repository, 2006",
+  "doi": "10.24432/C58K54"
+ },
+ "wang2019review": {
+  "text": "Y. Wang, Q. Chen, T. Hong, and C. Kang, \"Review of smart meter data analytics: Applications, methodologies, and challenges,\" IEEE Trans. Smart Grid, vol. 10, no. 3, pp. 3125-3148, 2019",
+  "doi": "10.1109/TSG.2018.2818167"
+ },
+ "hong2016": {
+  "text": "T. Hong and S. Fan, \"Probabilistic electric load forecasting: A tutorial review,\" Int. J. Forecast., vol. 32, no. 3, pp. 914-938, 2016",
+  "doi": "10.1016/j.ijforecast.2015.11.011"
+ },
+ "kong2019": {
+  "text": "W. Kong, Z. Y. Dong, Y. Jia, D. J. Hill, Y. Xu, and Y. Zhang, \"Short-term residential load forecasting based on LSTM recurrent neural network,\" IEEE Trans. Smart Grid, vol. 10, no. 1, pp. 841-851, 2019",
+  "doi": "10.1109/TSG.2017.2753802"
+ },
+ "ageng2021": {
+  "text": "D. Ageng, C.-Y. Huang, and R.-G. Cheng, \"A short-term household load forecasting framework using LSTM and data preparation,\" IEEE Access, vol. 9, pp. 167911-167919, 2021",
+  "doi": "10.1109/ACCESS.2021.3133702"
+ },
+ "kim2019": {
+  "text": "T.-Y. Kim and S.-B. Cho, \"Predicting residential energy consumption using CNN-LSTM neural networks,\" Energy, vol. 182, pp. 72-81, 2019",
+  "doi": "10.1016/j.energy.2019.05.230"
+ },
+ "nathan2026": {
+  "text": "N. Nathan and S. Pathmanaban, \"Peak-aware short-term household electricity consumption forecasting using deep learning and transformer-based architectures,\" Sci. Rep., 2026",
+  "doi": "10.1038/s41598-026-71915-2"
+ },
+ "abbas2026": {
+  "text": "E. A. Abbas, R. Alubady, A. Sahi, and M. Diykh, \"A hybrid CNN-transformer deep learning model for household electric energy consumption forecasting,\" Int. J. Energy Res., vol. 2026, no. 1, Art. no. 3999444, 2026",
+  "doi": "10.1155/er/3999444"
+ },
+ "shiblee2025": {
+  "text": "M. F. H. Shiblee and P. Koukaras, \"Short-term load forecasting in the Greek power distribution system: A comparative study of gradient boosting and deep learning models,\" Energies, vol. 18, no. 19, Art. no. 5060, 2025",
+  "doi": "10.3390/en18195060"
+ },
+ "makridakis2022": {
+  "text": "S. Makridakis, E. Spiliotis, and V. Assimakopoulos, \"M5 accuracy competition: Results, findings, and conclusions,\" Int. J. Forecast., vol. 38, no. 4, pp. 1346-1364, 2022",
+  "doi": "10.1016/j.ijforecast.2021.11.013"
+ },
+ "shwartz2022": {
+  "text": "R. Shwartz-Ziv and A. Armon, \"Tabular data: Deep learning is not all you need,\" Inf. Fusion, vol. 81, pp. 84-90, 2022",
+  "doi": "10.1016/j.inffus.2021.11.011"
+ },
+ "zeng2023": {
+  "text": "A. Zeng, M. Chen, L. Zhang, and Q. Xu, \"Are transformers effective for time series forecasting?,\" in Proc. AAAI Conf. Artif. Intell., vol. 37, no. 9, pp. 11121-11128, 2023",
+  "doi": "10.1609/aaai.v37i9.26317"
+ },
+ "hewamalage2021": {
+  "text": "H. Hewamalage, C. Bergmeir, and K. Bandara, \"Recurrent neural networks for time series forecasting: Current status and future directions,\" Int. J. Forecast., vol. 37, no. 1, pp. 388-427, 2021",
+  "doi": "10.1016/j.ijforecast.2020.06.008"
+ },
+ "chen2024": {
+  "text": "Y. Chen, C. Obrecht, and F. Kuznik, \"Enhancing peak prediction in residential load forecasting with soft dynamic time wrapping loss functions,\" Integr. Comput.-Aided Eng., vol. 31, no. 3, pp. 327-340, 2024",
+  "doi": "10.3233/ICA-230731"
+ },
+ "huang2026": {
+  "text": "Y. Huang, Y. Wang, R. Zou, L. Aslam, and Q. Hu, \"Cycle-aware adaptive mixture-of-experts with high-demand-sensitive asymmetric loss for effective electrical load forecasting,\" IEEE Trans. Power Syst., vol. 41, no. 6, pp. 4680-4695, 2026",
+  "doi": "10.1109/TPWRS.2026.3703864"
+ },
+ "wu2021": {
+  "text": "J. Wu, Y.-G. Wang, Y.-C. Tian, K. Burrage, and T. Cao, \"Support vector regression with asymmetric loss for optimal electric load forecasting,\" Energy, vol. 223, Art. no. 119969, 2021",
+  "doi": "10.1016/j.energy.2021.119969"
+ },
+ "alenany2026": {
+  "text": "M. O. Al Enany, M. H. Elnahal, and A. M. Gaber, \"Reducing peak load underprediction through risk-aware upper quantile forecasting: A university laboratory case study,\" Computers, vol. 15, no. 8, Art. no. 524, 2026",
+  "doi": "10.3390/computers15080524"
+ },
+ "wang2019pinball": {
+  "text": "Y. Wang, D. Gan, M. Sun, N. Zhang, Z. Lu, and C. Kang, \"Probabilistic individual load forecasting using pinball loss guided LSTM,\" Appl. Energy, vol. 235, pp. 10-20, 2019",
+  "doi": "10.1016/j.apenergy.2018.10.078"
+ },
+ "breiman2001": {
+  "text": "L. Breiman, \"Random forests,\" Mach. Learn., vol. 45, no. 1, pp. 5-32, 2001",
+  "doi": "10.1023/A:1010933404324"
+ },
+ "ke2017": {
+  "text": "G. Ke et al., \"LightGBM: A highly efficient gradient boosting decision tree,\" in Adv. Neural Inf. Process. Syst., vol. 30, pp. 3146-3154, 2017",
+  "doi": null,
+  "verify": false
+ },
+ "chen2016": {
+  "text": "T. Chen and C. Guestrin, \"XGBoost: A scalable tree boosting system,\" in Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Min., pp. 785-794, 2016",
+  "doi": "10.1145/2939672.2939785"
+ },
+ "prokhorenkova2018": {
+  "text": "L. Prokhorenkova, G. Gusev, A. Vorobev, A. V. Dorogush, and A. Gulin, \"CatBoost: Unbiased boosting with categorical features,\" in Adv. Neural Inf. Process. Syst., vol. 31, pp. 6638-6648, 2018",
+  "doi": null,
+  "verify": false
+ },
+ "hochreiter1997": {
+  "text": "S. Hochreiter and J. Schmidhuber, \"Long short-term memory,\" Neural Comput., vol. 9, no. 8, pp. 1735-1780, 1997",
+  "doi": "10.1162/neco.1997.9.8.1735"
+ },
+ "cho2014": {
+  "text": "K. Cho et al., \"Learning phrase representations using RNN encoder-decoder for statistical machine translation,\" in Proc. Conf. Empir. Methods Nat. Lang. Process. (EMNLP), pp. 1724-1734, 2014",
+  "doi": "10.3115/v1/D14-1179"
+ },
+ "bai2018": {
+  "text": "S. Bai, J. Z. Kolter, and V. Koltun, \"An empirical evaluation of generic convolutional and recurrent networks for sequence modeling,\" arXiv:1803.01271, 2018",
+  "doi": null,
+  "verify": false
+ },
+ "nie2023": {
+  "text": "Y. Nie, N. H. Nguyen, P. Sinthong, and J. Kalagnanam, \"A time series is worth 64 words: Long-term forecasting with transformers,\" in Proc. Int. Conf. Learn. Represent. (ICLR), 2023",
+  "doi": null,
+  "verify": false
+ },
+ "akiba2019": {
+  "text": "T. Akiba, S. Sano, T. Yanase, T. Ohta, and M. Koyama, \"Optuna: A next-generation hyperparameter optimization framework,\" in Proc. 25th ACM SIGKDD Int. Conf. Knowl. Discov. Data Min., pp. 2623-2631, 2019",
+  "doi": "10.1145/3292500.3330701"
+ },
+ "diebold1995": {
+  "text": "F. X. Diebold and R. S. Mariano, \"Comparing predictive accuracy,\" J. Bus. Econ. Stat., vol. 13, no. 3, pp. 253-263, 1995",
+  "doi": "10.1080/07350015.1995.10524599"
+ },
+ "harvey1997": {
+  "text": "D. Harvey, S. Leybourne, and P. Newbold, \"Testing the equality of prediction mean squared errors,\" Int. J. Forecast., vol. 13, no. 2, pp. 281-291, 1997",
+  "doi": "10.1016/S0169-2070(96)00719-4"
+ },
+ "lundberg2020": {
+  "text": "S. M. Lundberg et al., \"From local explanations to global understanding with explainable AI for trees,\" Nat. Mach. Intell., vol. 2, no. 1, pp. 56-67, 2020",
+  "doi": "10.1038/s42256-019-0138-9"
+ },
+ "hyndman2006": {
+  "text": "R. J. Hyndman and A. B. Koehler, \"Another look at measures of forecast accuracy,\" Int. J. Forecast., vol. 22, no. 4, pp. 679-688, 2006",
+  "doi": "10.1016/j.ijforecast.2006.03.001"
+ },
+ "tashman2000": {
+  "text": "L. J. Tashman, \"Out-of-sample tests of forecasting accuracy: An analysis and review,\" Int. J. Forecast., vol. 16, no. 4, pp. 437-450, 2000",
+  "doi": "10.1016/S0169-2070(00)00065-0"
+ },
+ "murray2017": {
+  "text": "D. Murray, L. Stankovic, and V. Stankovic, \"An electrical load measurements dataset of United Kingdom households from a two-year longitudinal study,\" Sci. Data, vol. 4, Art. no. 160122, 2017",
+  "doi": "10.1038/sdata.2016.122"
+ },
+ "refit2016": {
+  "text": "D. Murray and L. Stankovic, \"REFIT: Electrical load measurements (cleaned),\" Zenodo, 2016",
+  "doi": "10.5281/zenodo.5063428"
+ }
+}

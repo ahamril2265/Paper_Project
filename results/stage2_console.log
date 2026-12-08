@@ -1,0 +1,142 @@
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\stage2.py:203: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:214.)
+  self.cal = torch.from_numpy(d.frame[CAL].to_numpy(np.float32))
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+done: Naive (t-1) 0.0 s
+done: Seasonal naive (t-24) 0.0 s
+Random forest {'seed': 0, 'MAE': 0.35359544323414427, 'RMSE': 0.516215068993603, 'R2': 0.661177145897201, 'WAPE_pct': 28.346020950386812, 'bias': 0.004883560906066956, 'peak_MAE': 0.5850310533249328, 'peak_bias': -0.43645619538521097, 'n': 5102, 'train_s': 1.348537199999555, 'infer_s': 0.07040760000018054}
+Random forest {'seed': 1, 'MAE': 0.3535174626819628, 'RMSE': 0.5161260240111742, 'R2': 0.6612940269212566, 'WAPE_pct': 28.339769630104964, 'bias': 0.004697862664463886, 'peak_MAE': 0.5849987244505337, 'peak_bias': -0.4353779702223442, 'n': 5102, 'train_s': 1.293422599999758, 'infer_s': 0.0722568000019237}
+Random forest {'seed': 2, 'MAE': 0.3543838075568164, 'RMSE': 0.5174922664447432, 'R2': 0.6594984695093208, 'WAPE_pct': 28.409220270498537, 'bias': 0.005511426783638144, 'peak_MAE': 0.586604239349243, 'peak_bias': -0.436479862119193, 'n': 5102, 'train_s': 1.3388431000021228, 'infer_s': 0.07089239999913843}
+done: Random forest 202.7 s
+LightGBM {'seed': 0, 'MAE': 0.34164155034281013, 'RMSE': 0.4970369603593392, 'R2': 0.6858849754674936, 'WAPE_pct': 27.387735698639204, 'bias': 0.01618523262317274, 'peak_MAE': 0.5399329234797009, 'peak_bias': -0.369622438366127, 'n': 5102, 'best_iteration': 479, 'train_s': 8.478317099998094, 'infer_s': 0.019055200002185302}
+LightGBM {'seed': 1, 'MAE': 0.34331146652017674, 'RMSE': 0.49770435153366777, 'R2': 0.6850408598134454, 'WAPE_pct': 27.521604728500208, 'bias': 0.01837948656247794, 'peak_MAE': 0.5415383804022547, 'peak_bias': -0.3646042639307283, 'n': 5102, 'best_iteration': 514, 'train_s': 6.86145260000194, 'infer_s': 0.01808109999910812}
+LightGBM {'seed': 2, 'MAE': 0.3443436654267928, 'RMSE': 0.49801289499031576, 'R2': 0.6846502315071765, 'WAPE_pct': 27.604351077164345, 'bias': 0.021134044426015235, 'peak_MAE': 0.5412309207248, 'peak_bias': -0.3639565307610843, 'n': 5102, 'best_iteration': 550, 'train_s': 7.057891000000382, 'infer_s': 0.021916199999395758}
+done: LightGBM 240.1 s
+XGBoost {'seed': 0, 'MAE': 0.346365446491223, 'RMSE': 0.5045293293296035, 'R2': 0.676343617368168, 'WAPE_pct': 27.766427397733572, 'bias': 0.010573094815933482, 'peak_MAE': 0.566614636809462, 'peak_bias': -0.38602847136114615, 'n': 5102, 'best_iteration': 251, 'train_s': 0.5497203000013542, 'infer_s': 0.0029361999986576848}
+XGBoost {'seed': 1, 'MAE': 0.3488342029348924, 'RMSE': 0.5083584755374841, 'R2': 0.6714121673930524, 'WAPE_pct': 27.964335552978994, 'bias': 0.009215287736512125, 'peak_MAE': 0.5751543271674256, 'peak_bias': -0.40336734378413874, 'n': 5102, 'best_iteration': 182, 'train_s': 0.4722470000015164, 'infer_s': 0.001660400001128437}
+XGBoost {'seed': 2, 'MAE': 0.347900827392355, 'RMSE': 0.5067601545115833, 'R2': 0.6734751337776022, 'WAPE_pct': 27.88951139110249, 'bias': 0.014559122899236044, 'peak_MAE': 0.5668958355464281, 'peak_bias': -0.37925037540426604, 'n': 5102, 'best_iteration': 231, 'train_s': 0.5200860000004468, 'infer_s': 0.001863100002083229}
+done: XGBoost 40.8 s
+CatBoost {'seed': 0, 'MAE': 0.34741479511083995, 'RMSE': 0.5016094702437084, 'R2': 0.6800789658959869, 'WAPE_pct': 27.850548555189288, 'bias': 0.011535418243984652, 'peak_MAE': 0.5602643599288097, 'peak_bias': -0.3789956548444567, 'n': 5102, 'best_iteration': 1098, 'train_s': 18.848730699999578, 'infer_s': 0.0031233000008796807}
+CatBoost {'seed': 1, 'MAE': 0.3474655715108929, 'RMSE': 0.5022500299889491, 'R2': 0.6792613601845844, 'WAPE_pct': 27.854619051365706, 'bias': 0.012019378937027085, 'peak_MAE': 0.5610047243525823, 'peak_bias': -0.3772813001218875, 'n': 5102, 'best_iteration': 1108, 'train_s': 19.065465399999084, 'infer_s': 0.0038587999988521915}
+CatBoost {'seed': 2, 'MAE': 0.3488998071244431, 'RMSE': 0.5040473365526191, 'R2': 0.6769617202760116, 'WAPE_pct': 27.96959472067195, 'bias': 0.00921615670007277, 'peak_MAE': 0.5643257840534054, 'peak_bias': -0.38277986374747947, 'n': 5102, 'best_iteration': 785, 'train_s': 13.993832000000111, 'infer_s': 0.002642399998876499}
+done: CatBoost 376.7 s
+GRU {'seed': 0, 'MAE': 0.3618634023461991, 'RMSE': 0.5211765790193486, 'R2': 0.654632774152941, 'WAPE_pct': 29.00882288036546, 'bias': -0.03514380852289758, 'peak_MAE': 0.6013494236296527, 'peak_bias': -0.46227356793847235, 'n': 5102, 'train_s': 195.25917680000202, 'infer_s': 0.2299747999968531, 'epochs': 23, 'n_params': 258241}
+GRU {'seed': 1, 'MAE': 0.35776196697426293, 'RMSE': 0.5191120206454094, 'R2': 0.6573635895718739, 'WAPE_pct': 28.680030823781816, 'bias': -0.04083789156594054, 'peak_MAE': 0.5924923793395909, 'peak_bias': -0.44725730089138604, 'n': 5102, 'train_s': 235.53559079999832, 'infer_s': 0.2686920999985887, 'epochs': 27, 'n_params': 258241}
+GRU {'seed': 2, 'MAE': 0.36160457776729893, 'RMSE': 0.5224891919539034, 'R2': 0.6528909293379166, 'WAPE_pct': 28.98807417707654, 'bias': 0.0014776511524541005, 'peak_MAE': 0.5696272279855938, 'peak_bias': -0.3736035582112888, 'n': 5102, 'train_s': 194.1353487000015, 'infer_s': 0.27440460000070743, 'epochs': 23, 'n_params': 258241}
+done: GRU 3288.7 s
+LSTM {'seed': 0, 'MAE': 0.35863993271057754, 'RMSE': 0.5272597334595489, 'R2': 0.6465234952527954, 'WAPE_pct': 28.750413051922738, 'bias': -0.03282022990516941, 'peak_MAE': 0.6003919993927364, 'peak_bias': -0.4337771272200036, 'n': 5102, 'train_s': 188.95305250000092, 'infer_s': 0.20119659999909345, 'epochs': 23, 'n_params': 342849}
+LSTM {'seed': 1, 'MAE': 0.3659298125181986, 'RMSE': 0.5261209312945395, 'R2': 0.6480487590667299, 'WAPE_pct': 29.33480713761178, 'bias': -0.0002711767058353566, 'peak_MAE': 0.5838493772684719, 'peak_bias': -0.41925765902835227, 'n': 5102, 'train_s': 166.58429909999904, 'infer_s': 0.20507870000074035, 'epochs': 20, 'n_params': 342849}
+LSTM {'seed': 2, 'MAE': 0.36608532467699484, 'RMSE': 0.5273669745431324, 'R2': 0.6463796911425259, 'WAPE_pct': 29.347273788400482, 'bias': 0.0004702023703386617, 'peak_MAE': 0.5853570966450418, 'peak_bias': -0.3763767869416243, 'n': 5102, 'train_s': 192.56469700000162, 'infer_s': 0.1991156999974919, 'epochs': 23, 'n_params': 342849}
+done: LSTM 4115.8 s
+TCN {'seed': 0, 'MAE': 0.3614451977281701, 'RMSE': 0.5306539298765051, 'R2': 0.6419578881275025, 'WAPE_pct': 28.975297457198884, 'bias': -0.052501220518678775, 'peak_MAE': 0.6176824383665378, 'peak_bias': -0.49538426204367775, 'n': 5102, 'train_s': 28.39583219999986, 'infer_s': 0.015043499999592314, 'epochs': 20, 'n_params': 9089}
+TCN {'seed': 1, 'MAE': 0.37010697536812764, 'RMSE': 0.534279756016683, 'R2': 0.6370483472440418, 'WAPE_pct': 29.66966989651577, 'bias': -0.04288461642012753, 'peak_MAE': 0.6113489902873074, 'peak_bias': -0.46820226451485464, 'n': 5102, 'train_s': 24.20396670000264, 'infer_s': 0.013221799999882933, 'epochs': 17, 'n_params': 9089}
+TCN {'seed': 2, 'MAE': 0.3713978877920786, 'RMSE': 0.5268836057435121, 'R2': 0.6470276296682387, 'WAPE_pct': 29.773156045205187, 'bias': 0.004242660171724473, 'peak_MAE': 0.5882716652806922, 'peak_bias': -0.4560026810305912, 'n': 5102, 'train_s': 22.98261730000013, 'infer_s': 0.014032499999302672, 'epochs': 16, 'n_params': 9089}
+done: TCN 1528.5 s
+PatchTST-style Transformer {'seed': 0, 'MAE': 0.378048823236497, 'RMSE': 0.5379677835732569, 'R2': 0.6320202860320004, 'WAPE_pct': 30.306329079684357, 'bias': -0.005235284789549767, 'peak_MAE': 0.5886987893279138, 'peak_bias': -0.4334908161677514, 'n': 5102, 'train_s': 24.209320100002515, 'infer_s': 0.00804229999994277, 'epochs': 16, 'n_params': 35841}
+PatchTST-style Transformer {'seed': 1, 'MAE': 0.38460746908949484, 'RMSE': 0.5398022094935744, 'R2': 0.6295064461809623, 'WAPE_pct': 30.83210370804159, 'bias': 0.0516971641727598, 'peak_MAE': 0.5416439525443736, 'peak_bias': -0.35176846794232813, 'n': 5102, 'train_s': 22.363779199997225, 'infer_s': 0.008299000000988599, 'epochs': 15, 'n_params': 35841}
+PatchTST-style Transformer {'seed': 2, 'MAE': 0.3764517026651548, 'RMSE': 0.546080341175799, 'R2': 0.6208383321587712, 'WAPE_pct': 30.178295718277088, 'bias': -0.10930650852015644, 'peak_MAE': 0.6798081887494574, 'peak_bias': -0.6010644359933321, 'n': 5102, 'train_s': 34.3632343000063, 'infer_s': 0.00818520000029821, 'epochs': 23, 'n_params': 35841}
+done: PatchTST-style Transformer 913.6 s

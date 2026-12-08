@@ -1,0 +1,154 @@
+[
+  {
+    "group": "standard",
+    "best": "Seasonal naive",
+    "other": "Naive",
+    "seed": 0,
+    "DM": -2.501797834244759,
+    "p": 0.012610545147954308
+  },
+  {
+    "group": "standard",
+    "best": "Seasonal naive",
+    "other": "Random forest",
+    "seed": 0,
+    "DM": -0.005708895465649691,
+    "p": 0.9954468039621017
+  },
+  {
+    "group": "standard",
+    "best": "Seasonal naive",
+    "other": "LightGBM",
+    "seed": 0,
+    "DM": -3.0203352023548167,
+    "p": 0.0026278494459800617
+  },
+  {
+    "group": "standard",
+    "best": "Seasonal naive",
+    "other": "XGBoost",
+    "seed": 0,
+    "DM": -3.183791779996018,
+    "p": 0.001525697485692957
+  },
+  {
+    "group": "standard",
+    "best": "Seasonal naive",
+    "other": "CatBoost",
+    "seed": 0,
+    "DM": -3.3977898996198665,
+    "p": 0.0007224090135073025
+  },
+  {
+    "group": "standard",
+    "best": "Seasonal naive",
+    "other": "GRU",
+    "seed": 0,
+    "DM": -18.788585952426793,
+    "p": 8.610393231956643e-63
+  },
+  {
+    "group": "standard",
+    "best": "Seasonal naive",
+    "other": "LSTM",
+    "seed": 0,
+    "DM": -22.799384766548688,
+    "p": 3.159171534502989e-84
+  },
+  {
+    "group": "standard",
+    "best": "Seasonal naive",
+    "other": "TCN",
+    "seed": 0,
+    "DM": -12.454159444531378,
+    "p": 5.771671077397386e-32
+  },
+  {
+    "group": "standard",
+    "best": "Seasonal naive",
+    "other": "PatchTST-style Transformer",
+    "seed": 0,
+    "DM": -12.477322261014699,
+    "p": 4.5730305037547743e-32
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Naive",
+    "seed": 0,
+    "DM": -5.85717819100877,
+    "p": 7.607536330951296e-09
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Seasonal naive",
+    "seed": 0,
+    "DM": -2.4767283627578154,
+    "p": 0.013522365127914835
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Random forest",
+    "seed": 0,
+    "DM": -8.341223116822224,
+    "p": 4.691558210630742e-16
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM",
+    "seed": 0,
+    "DM": -14.15324460029841,
+    "p": 1.1758526788820821e-39
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "XGBoost",
+    "seed": 0,
+    "DM": -13.40838092632431,
+    "p": 3.221473765741641e-36
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "CatBoost",
+    "seed": 0,
+    "DM": -12.03487700737136,
+    "p": 3.731164837302e-30
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU",
+    "seed": 0,
+    "DM": -32.904339431993066,
+    "p": 1.2760810043481424e-138
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LSTM",
+    "seed": 0,
+    "DM": -38.18315710089561,
+    "p": 1.2490241488446495e-165
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "TCN",
+    "seed": 0,
+    "DM": -26.77253434425336,
+    "p": 7.990741116478705e-106
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "PatchTST-style Transformer",
+    "seed": 0,
+    "DM": -26.06279872829412,
+    "p": 5.731689251590231e-102
+  }
+]

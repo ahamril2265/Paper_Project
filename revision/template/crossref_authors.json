@@ -1,0 +1,762 @@
+{
+ "wang2019review": {
+  "n": 4,
+  "authors": [
+   [
+    "Yi",
+    "Wang"
+   ],
+   [
+    "Qixin",
+    "Chen"
+   ],
+   [
+    "Tao",
+    "Hong"
+   ],
+   [
+    "Chongqing",
+    "Kang"
+   ]
+  ],
+  "date": [
+   2019,
+   5
+  ],
+  "vol": "10",
+  "issue": "3",
+  "page": "3125-3148",
+  "art": null
+ },
+ "hong2016": {
+  "n": 2,
+  "authors": [
+   [
+    "Tao",
+    "Hong"
+   ],
+   [
+    "Shu",
+    "Fan"
+   ]
+  ],
+  "date": [
+   2016,
+   7
+  ],
+  "vol": "32",
+  "issue": "3",
+  "page": "914-938",
+  "art": null
+ },
+ "kong2019": {
+  "n": 6,
+  "authors": [
+   [
+    "Weicong",
+    "Kong"
+   ],
+   [
+    "Zhao Yang",
+    "Dong"
+   ],
+   [
+    "Youwei",
+    "Jia"
+   ],
+   [
+    "David J.",
+    "Hill"
+   ],
+   [
+    "Yan",
+    "Xu"
+   ],
+   [
+    "Yuan",
+    "Zhang"
+   ]
+  ],
+  "date": [
+   2019,
+   1
+  ],
+  "vol": "10",
+  "issue": "1",
+  "page": "841-851",
+  "art": null
+ },
+ "ageng2021": {
+  "n": 3,
+  "authors": [
+   [
+    "Derni",
+    "Ageng"
+   ],
+   [
+    "Chin-Ya",
+    "Huang"
+   ],
+   [
+    "Ray-Guang",
+    "Cheng"
+   ]
+  ],
+  "date": [
+   2021
+  ],
+  "vol": "9",
+  "issue": null,
+  "page": "167911-167919",
+  "art": null
+ },
+ "kim2019": {
+  "n": 2,
+  "authors": [
+   [
+    "Tae-Young",
+    "Kim"
+   ],
+   [
+    "Sung-Bae",
+    "Cho"
+   ]
+  ],
+  "date": [
+   2019,
+   9
+  ],
+  "vol": "182",
+  "issue": null,
+  "page": "72-81",
+  "art": null
+ },
+ "nathan2026": {
+  "n": 2,
+  "authors": [
+   [
+    "Naveen",
+    "Nathan"
+   ],
+   [
+    "Sriramakrishnan",
+    "Pathmanaban"
+   ]
+  ],
+  "date": [
+   2026,
+   9,
+   22
+  ],
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "art": null
+ },
+ "abbas2026": {
+  "n": 4,
+  "authors": [
+   [
+    "Elaf Adel",
+    "Abbas"
+   ],
+   [
+    "Raaid",
+    "Alubady"
+   ],
+   [
+    "Aqeel",
+    "Sahi"
+   ],
+   [
+    "Mohammed",
+    "Diykh"
+   ]
+  ],
+  "date": [
+   2026,
+   1
+  ],
+  "vol": "2026",
+  "issue": "1",
+  "page": null,
+  "art": "3999444"
+ },
+ "shiblee2025": {
+  "n": 2,
+  "authors": [
+   [
+    "Md Fazle Hasan",
+    "Shiblee"
+   ],
+   [
+    "Paraskevas",
+    "Koukaras"
+   ]
+  ],
+  "date": [
+   2025,
+   9,
+   23
+  ],
+  "vol": "18",
+  "issue": "19",
+  "page": "5060",
+  "art": null
+ },
+ "makridakis2022": {
+  "n": 3,
+  "authors": [
+   [
+    "Spyros",
+    "Makridakis"
+   ],
+   [
+    "Evangelos",
+    "Spiliotis"
+   ],
+   [
+    "Vassilios",
+    "Assimakopoulos"
+   ]
+  ],
+  "date": [
+   2022,
+   10
+  ],
+  "vol": "38",
+  "issue": "4",
+  "page": "1346-1364",
+  "art": null
+ },
+ "shwartz2022": {
+  "n": 2,
+  "authors": [
+   [
+    "Ravid",
+    "Shwartz-Ziv"
+   ],
+   [
+    "Amitai",
+    "Armon"
+   ]
+  ],
+  "date": [
+   2022,
+   5
+  ],
+  "vol": "81",
+  "issue": null,
+  "page": "84-90",
+  "art": null
+ },
+ "zeng2023": {
+  "n": 4,
+  "authors": [
+   [
+    "Ailing",
+    "Zeng"
+   ],
+   [
+    "Muxi",
+    "Chen"
+   ],
+   [
+    "Lei",
+    "Zhang"
+   ],
+   [
+    "Qiang",
+    "Xu"
+   ]
+  ],
+  "date": [
+   2023,
+   6,
+   26
+  ],
+  "vol": "37",
+  "issue": "9",
+  "page": "11121-11128",
+  "art": null
+ },
+ "hewamalage2021": {
+  "n": 3,
+  "authors": [
+   [
+    "Hansika",
+    "Hewamalage"
+   ],
+   [
+    "Christoph",
+    "Bergmeir"
+   ],
+   [
+    "Kasun",
+    "Bandara"
+   ]
+  ],
+  "date": [
+   2021,
+   1
+  ],
+  "vol": "37",
+  "issue": "1",
+  "page": "388-427",
+  "art": null
+ },
+ "chen2024": {
+  "n": 3,
+  "authors": [
+   [
+    "Yuyao",
+    "Chen"
+   ],
+   [
+    "Christian",
+    "Obrecht"
+   ],
+   [
+    "Frédéric",
+    "Kuznik"
+   ]
+  ],
+  "date": [
+   2024,
+   4,
+   26
+  ],
+  "vol": "31",
+  "issue": "3",
+  "page": "327-340",
+  "art": null
+ },
+ "huang2026": {
+  "n": 5,
+  "authors": [
+   [
+    "Yaohui",
+    "Huang"
+   ],
+   [
+    "Yun",
+    "Wang"
+   ],
+   [
+    "Runmin",
+    "Zou"
+   ],
+   [
+    "Laeeq",
+    "Aslam"
+   ],
+   [
+    "Qinghua",
+    "Hu"
+   ]
+  ],
+  "date": [
+   2026,
+   11
+  ],
+  "vol": "41",
+  "issue": "6",
+  "page": "4680-4695",
+  "art": null
+ },
+ "wu2021": {
+  "n": 5,
+  "authors": [
+   [
+    "Jinran",
+    "Wu"
+   ],
+   [
+    "You-Gan",
+    "Wang"
+   ],
+   [
+    "Yu-Chu",
+    "Tian"
+   ],
+   [
+    "Kevin",
+    "Burrage"
+   ],
+   [
+    "Taoyun",
+    "Cao"
+   ]
+  ],
+  "date": [
+   2021,
+   5
+  ],
+  "vol": "223",
+  "issue": null,
+  "page": "119969",
+  "art": "119969"
+ },
+ "alenany2026": {
+  "n": 3,
+  "authors": [
+   [
+    "Marwa O.",
+    "Al Enany"
+   ],
+   [
+    "Mazen Hesham",
+    "Elnahal"
+   ],
+   [
+    "Amira M.",
+    "Gaber"
+   ]
+  ],
+  "date": [
+   2026,
+   8,
+   13
+  ],
+  "vol": "15",
+  "issue": "8",
+  "page": "524",
+  "art": null
+ },
+ "wang2019pinball": {
+  "n": 6,
+  "authors": [
+   [
+    "Yi",
+    "Wang"
+   ],
+   [
+    "Dahua",
+    "Gan"
+   ],
+   [
+    "Mingyang",
+    "Sun"
+   ],
+   [
+    "Ning",
+    "Zhang"
+   ],
+   [
+    "Zongxiang",
+    "Lu"
+   ],
+   [
+    "Chongqing",
+    "Kang"
+   ]
+  ],
+  "date": [
+   2019,
+   2
+  ],
+  "vol": "235",
+  "issue": null,
+  "page": "10-20",
+  "art": null
+ },
+ "breiman2001": {
+  "n": 1,
+  "authors": [
+   [
+    "Leo",
+    "Breiman"
+   ]
+  ],
+  "date": [
+   2001,
+   10
+  ],
+  "vol": "45",
+  "issue": "1",
+  "page": "5-32",
+  "art": null
+ },
+ "chen2016": {
+  "n": 2,
+  "authors": [
+   [
+    "Tianqi",
+    "Chen"
+   ],
+   [
+    "Carlos",
+    "Guestrin"
+   ]
+  ],
+  "date": [
+   2016,
+   8,
+   13
+  ],
+  "vol": null,
+  "issue": null,
+  "page": "785-794",
+  "art": null
+ },
+ "hochreiter1997": {
+  "n": 2,
+  "authors": [
+   [
+    "Sepp",
+    "Hochreiter"
+   ],
+   [
+    "Jürgen",
+    "Schmidhuber"
+   ]
+  ],
+  "date": [
+   1997,
+   11,
+   1
+  ],
+  "vol": "9",
+  "issue": "8",
+  "page": "1735-1780",
+  "art": null
+ },
+ "cho2014": {
+  "n": 7,
+  "authors": [
+   [
+    "Kyunghyun",
+    "Cho"
+   ],
+   [
+    "Bart",
+    "van Merrienboer"
+   ],
+   [
+    "Caglar",
+    "Gulcehre"
+   ],
+   [
+    "Dzmitry",
+    "Bahdanau"
+   ],
+   [
+    "Fethi",
+    "Bougares"
+   ],
+   [
+    "Holger",
+    "Schwenk"
+   ],
+   [
+    "Yoshua",
+    "Bengio"
+   ]
+  ],
+  "date": [
+   2014
+  ],
+  "vol": null,
+  "issue": null,
+  "page": "1724-1734",
+  "art": null
+ },
+ "akiba2019": {
+  "n": 5,
+  "authors": [
+   [
+    "Takuya",
+    "Akiba"
+   ],
+   [
+    "Shotaro",
+    "Sano"
+   ],
+   [
+    "Toshihiko",
+    "Yanase"
+   ],
+   [
+    "Takeru",
+    "Ohta"
+   ],
+   [
+    "Masanori",
+    "Koyama"
+   ]
+  ],
+  "date": [
+   2019,
+   7,
+   25
+  ],
+  "vol": null,
+  "issue": null,
+  "page": "2623-2631",
+  "art": null
+ },
+ "diebold1995": {
+  "n": 2,
+  "authors": [
+   [
+    "Francis X.",
+    "Diebold"
+   ],
+   [
+    "Roberto S.",
+    "Mariano"
+   ]
+  ],
+  "date": [
+   1995,
+   7
+  ],
+  "vol": "13",
+  "issue": "3",
+  "page": "253-263",
+  "art": null
+ },
+ "harvey1997": {
+  "n": 3,
+  "authors": [
+   [
+    "David",
+    "Harvey"
+   ],
+   [
+    "Stephen",
+    "Leybourne"
+   ],
+   [
+    "Paul",
+    "Newbold"
+   ]
+  ],
+  "date": [
+   1997,
+   6
+  ],
+  "vol": "13",
+  "issue": "2",
+  "page": "281-291",
+  "art": null
+ },
+ "lundberg2020": {
+  "n": 10,
+  "authors": [
+   [
+    "Scott M.",
+    "Lundberg"
+   ],
+   [
+    "Gabriel",
+    "Erion"
+   ],
+   [
+    "Hugh",
+    "Chen"
+   ],
+   [
+    "Alex",
+    "DeGrave"
+   ],
+   [
+    "Jordan M.",
+    "Prutkin"
+   ],
+   [
+    "Bala",
+    "Nair"
+   ],
+   [
+    "Ronit",
+    "Katz"
+   ],
+   [
+    "Jonathan",
+    "Himmelfarb"
+   ],
+   [
+    "Nisha",
+    "Bansal"
+   ],
+   [
+    "Su-In",
+    "Lee"
+   ]
+  ],
+  "date": [
+   2020,
+   1,
+   17
+  ],
+  "vol": "2",
+  "issue": "1",
+  "page": "56-67",
+  "art": null
+ },
+ "hyndman2006": {
+  "n": 2,
+  "authors": [
+   [
+    "Rob J.",
+    "Hyndman"
+   ],
+   [
+    "Anne B.",
+    "Koehler"
+   ]
+  ],
+  "date": [
+   2006,
+   10
+  ],
+  "vol": "22",
+  "issue": "4",
+  "page": "679-688",
+  "art": null
+ },
+ "tashman2000": {
+  "n": 1,
+  "authors": [
+   [
+    "Leonard J.",
+    "Tashman"
+   ]
+  ],
+  "date": [
+   2000,
+   10
+  ],
+  "vol": "16",
+  "issue": "4",
+  "page": "437-450",
+  "art": null
+ },
+ "murray2017": {
+  "n": 3,
+  "authors": [
+   [
+    "David",
+    "Murray"
+   ],
+   [
+    "Lina",
+    "Stankovic"
+   ],
+   [
+    "Vladimir",
+    "Stankovic"
+   ]
+  ],
+  "date": [
+   2017,
+   1,
+   5
+  ],
+  "vol": "4",
+  "issue": null,
+  "page": null,
+  "art": "160122"
+ }
+}

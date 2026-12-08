@@ -1,0 +1,458 @@
+[
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "Naive",
+    "seed": 0,
+    "DM": -1.7643589206794172,
+    "p": 0.07784031122960029
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "Naive",
+    "seed": 1,
+    "DM": -1.7848295025065244,
+    "p": 0.0744564963190251
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "Naive",
+    "seed": 2,
+    "DM": -1.49978027166339,
+    "p": 0.1338458224627551
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "Seasonal naive",
+    "seed": 0,
+    "DM": -1.7643589206794172,
+    "p": 0.07784031122960029
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "Seasonal naive",
+    "seed": 1,
+    "DM": -1.7848295025065244,
+    "p": 0.0744564963190251
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "Seasonal naive",
+    "seed": 2,
+    "DM": -1.49978027166339,
+    "p": 0.1338458224627551
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "LightGBM",
+    "seed": 0,
+    "DM": -1.984303325710649,
+    "p": 0.047372921888843976
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "LightGBM",
+    "seed": 1,
+    "DM": -1.0316905192926447,
+    "p": 0.30235502901272737
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "LightGBM",
+    "seed": 2,
+    "DM": -0.7643019269608561,
+    "p": 0.44478701730253767
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "XGBoost",
+    "seed": 0,
+    "DM": -1.3319096210519765,
+    "p": 0.18305767010193902
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "XGBoost",
+    "seed": 1,
+    "DM": -0.9828709516059393,
+    "p": 0.325802387214167
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "XGBoost",
+    "seed": 2,
+    "DM": -0.36589705203341566,
+    "p": 0.7144846783378072
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "CatBoost",
+    "seed": 0,
+    "DM": -0.08123936090736666,
+    "p": 0.9352605841990962
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "CatBoost",
+    "seed": 1,
+    "DM": -2.20468091207177,
+    "p": 0.027601957613866173
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "CatBoost",
+    "seed": 2,
+    "DM": 0.5394050988864821,
+    "p": 0.5896737453904766
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "GRU",
+    "seed": 0,
+    "DM": -0.2710543506249525,
+    "p": 0.7863801550388896
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "GRU",
+    "seed": 1,
+    "DM": -2.766520113085677,
+    "p": 0.005723437760177444
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "GRU",
+    "seed": 2,
+    "DM": -1.5287586565868547,
+    "p": 0.12649911295387464
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "LSTM",
+    "seed": 0,
+    "DM": 1.46865290305867,
+    "p": 0.1421008187197163
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "LSTM",
+    "seed": 1,
+    "DM": -3.2966837611606956,
+    "p": 0.0009972773571870622
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "LSTM",
+    "seed": 2,
+    "DM": -1.1120838250441112,
+    "p": 0.26624987728308347
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "TCN",
+    "seed": 0,
+    "DM": 0.6031816079450337,
+    "p": 0.5464634958484594
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "TCN",
+    "seed": 1,
+    "DM": -7.350282632397657,
+    "p": 2.9806681443672323e-13
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "TCN",
+    "seed": 2,
+    "DM": -1.3324461173148654,
+    "p": 0.1828814514056846
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "PatchTST-style Transformer",
+    "seed": 0,
+    "DM": 1.086423893918327,
+    "p": 0.27743623720453325
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "PatchTST-style Transformer",
+    "seed": 1,
+    "DM": -7.515453665948775,
+    "p": 8.869343053250889e-14
+  },
+  {
+    "group": "standard",
+    "best": "Random forest",
+    "other": "PatchTST-style Transformer",
+    "seed": 2,
+    "DM": -2.1743796830685542,
+    "p": 0.02980585909973732
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Naive",
+    "seed": 0,
+    "DM": -8.259861607976449,
+    "p": 2.7822942799780943e-16
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Naive",
+    "seed": 1,
+    "DM": -8.19108179537359,
+    "p": 4.837776723055931e-16
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Naive",
+    "seed": 2,
+    "DM": -8.737302718473478,
+    "p": 5.334470322614043e-18
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Seasonal naive",
+    "seed": 0,
+    "DM": -8.259861607976449,
+    "p": 2.7822942799780943e-16
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Seasonal naive",
+    "seed": 1,
+    "DM": -8.19108179537359,
+    "p": 4.837776723055931e-16
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Seasonal naive",
+    "seed": 2,
+    "DM": -8.737302718473478,
+    "p": 5.334470322614043e-18
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Random forest",
+    "seed": 0,
+    "DM": -8.294561560538272,
+    "p": 2.1014191186875656e-16
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Random forest",
+    "seed": 1,
+    "DM": -8.326660054895353,
+    "p": 1.6193891395673406e-16
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Random forest",
+    "seed": 2,
+    "DM": -8.677725197893546,
+    "p": 8.832960267356806e-18
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM",
+    "seed": 0,
+    "DM": -7.781936508353968,
+    "p": 1.191927338921164e-14
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM",
+    "seed": 1,
+    "DM": -8.61257743111814,
+    "p": 1.5277849200761375e-17
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM",
+    "seed": 2,
+    "DM": -7.889211686257657,
+    "p": 5.2192748857322885e-15
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "XGBoost",
+    "seed": 0,
+    "DM": -7.6320943638729215,
+    "p": 3.7132616702194896e-14
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "XGBoost",
+    "seed": 1,
+    "DM": -8.200755105108593,
+    "p": 4.476792761793715e-16
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "XGBoost",
+    "seed": 2,
+    "DM": -7.329291506777756,
+    "p": 3.47099786707138e-13
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "CatBoost",
+    "seed": 0,
+    "DM": -8.64817876821847,
+    "p": 1.1329879613675491e-17
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "CatBoost",
+    "seed": 1,
+    "DM": -8.983649644577882,
+    "p": 6.41632810194522e-19
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "CatBoost",
+    "seed": 2,
+    "DM": -8.779688617005437,
+    "p": 3.719283249152599e-18
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU",
+    "seed": 0,
+    "DM": -8.809778009895666,
+    "p": 2.876446589157254e-18
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU",
+    "seed": 1,
+    "DM": -9.830097155904323,
+    "p": 2.9810092431483757e-22
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU",
+    "seed": 2,
+    "DM": -9.995577340796697,
+    "p": 6.193359590261065e-23
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LSTM",
+    "seed": 0,
+    "DM": -8.06046861656882,
+    "p": 1.3673600665572177e-15
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LSTM",
+    "seed": 1,
+    "DM": -5.919383287303517,
+    "p": 3.857196875463099e-09
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LSTM",
+    "seed": 2,
+    "DM": -9.892587776458429,
+    "p": 1.6513089731425856e-22
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "TCN",
+    "seed": 0,
+    "DM": -8.702061844335727,
+    "p": 7.191235181854515e-18
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "TCN",
+    "seed": 1,
+    "DM": -12.12579412105266,
+    "p": 1.365494494400769e-32
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "TCN",
+    "seed": 2,
+    "DM": -9.21521559357098,
+    "p": 8.354444657842698e-20
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "PatchTST-style Transformer",
+    "seed": 0,
+    "DM": -7.6514723314891295,
+    "p": 3.209396381191107e-14
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "PatchTST-style Transformer",
+    "seed": 1,
+    "DM": -11.940358101524653,
+    "p": 1.093066006192643e-31
+  },
+  {
+    "group": "all",
+    "best": "LightGBM quantile tau=0.5",
+    "other": "PatchTST-style Transformer",
+    "seed": 2,
+    "DM": -8.715376815252572,
+    "p": 6.424654660220668e-18
+  }
+]

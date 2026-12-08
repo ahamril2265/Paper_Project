@@ -1,0 +1,382 @@
+[
+  {
+    "ablation": "None (full model)",
+    "removed": [],
+    "model": "LightGBM",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.2977813324115753,
+        "RMSE": 0.43704112002530954,
+        "R2": 0.6234245983392867,
+        "WAPE_pct": 31.125700817730497,
+        "bias": 0.0024444321006976025,
+        "peak_MAE": 0.48105349342057646,
+        "peak_bias": -0.34225213621711714,
+        "n": 4981,
+        "train_s": 10.681542200007243
+      }
+    ]
+  },
+  {
+    "ablation": "None (full model)",
+    "removed": [],
+    "model": "GRU",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.360999101936872,
+        "RMSE": 0.5091246892071686,
+        "R2": 0.4889590956880344,
+        "WAPE_pct": 37.733560903093384,
+        "bias": 0.01965875236249673,
+        "peak_MAE": 0.5599058225387736,
+        "peak_bias": -0.36700932195893654,
+        "n": 4981,
+        "train_s": 1.0720796000096016,
+        "infer_s": 0.019170899991877377,
+        "epochs": 1
+      }
+    ]
+  },
+  {
+    "ablation": "- Sub_metering_1 (kitchen)",
+    "removed": [
+      "Sub_metering_1"
+    ],
+    "model": "LightGBM",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.30308846967379527,
+        "RMSE": 0.44334060219950017,
+        "R2": 0.6124904939499372,
+        "WAPE_pct": 31.68043124789116,
+        "bias": 0.0016554920824675887,
+        "peak_MAE": 0.4881827719729214,
+        "peak_bias": -0.3563081552496844,
+        "n": 4981,
+        "train_s": 7.193825399997877
+      }
+    ]
+  },
+  {
+    "ablation": "- Sub_metering_1 (kitchen)",
+    "removed": [
+      "Sub_metering_1"
+    ],
+    "model": "GRU",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.36030658685166955,
+        "RMSE": 0.5094928365469857,
+        "R2": 0.4882197625748045,
+        "WAPE_pct": 37.661175514865,
+        "bias": 0.006209818873410044,
+        "peak_MAE": 0.5686255757501859,
+        "peak_bias": -0.38894875168102905,
+        "n": 4981,
+        "train_s": 1.051729200000409,
+        "infer_s": 0.019676800002343953,
+        "epochs": 1
+      }
+    ]
+  },
+  {
+    "ablation": "- Sub_metering_2 (laundry)",
+    "removed": [
+      "Sub_metering_2"
+    ],
+    "model": "LightGBM",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.2974414444163326,
+        "RMSE": 0.44010615245553836,
+        "R2": 0.6181241215352681,
+        "WAPE_pct": 31.0901739028437,
+        "bias": 0.001970780773461694,
+        "peak_MAE": 0.4824869182020107,
+        "peak_bias": -0.34643847947895184,
+        "n": 4981,
+        "train_s": 9.035409500007518
+      }
+    ]
+  },
+  {
+    "ablation": "- Sub_metering_2 (laundry)",
+    "removed": [
+      "Sub_metering_2"
+    ],
+    "model": "GRU",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.36080606478550836,
+        "RMSE": 0.5082244746793806,
+        "R2": 0.4907647033828022,
+        "WAPE_pct": 37.71338362545347,
+        "bias": 0.020132972432840728,
+        "peak_MAE": 0.5588199870627004,
+        "peak_bias": -0.3772212602723947,
+        "n": 4981,
+        "train_s": 1.06214959998033,
+        "infer_s": 0.017520900000818074,
+        "epochs": 1
+      }
+    ]
+  },
+  {
+    "ablation": "- Sub_metering_3 (water heater / AC)",
+    "removed": [
+      "Sub_metering_3"
+    ],
+    "model": "LightGBM",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.31432485537427474,
+        "RMSE": 0.4541576626673226,
+        "R2": 0.5933501286542662,
+        "WAPE_pct": 32.85491850252658,
+        "bias": 0.007094700424200694,
+        "peak_MAE": 0.4931256936701632,
+        "peak_bias": -0.3577873842321927,
+        "n": 4981,
+        "train_s": 5.881414600007702
+      }
+    ]
+  },
+  {
+    "ablation": "- Sub_metering_3 (water heater / AC)",
+    "removed": [
+      "Sub_metering_3"
+    ],
+    "model": "GRU",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.36286048651291025,
+        "RMSE": 0.5123240775524432,
+        "R2": 0.4825160547046371,
+        "WAPE_pct": 37.92812279504041,
+        "bias": 0.019602901781231676,
+        "peak_MAE": 0.5573314553026892,
+        "peak_bias": -0.35951059697787036,
+        "n": 4981,
+        "train_s": 1.0057722000055946,
+        "infer_s": 0.01842810001107864,
+        "epochs": 1
+      }
+    ]
+  },
+  {
+    "ablation": "- all sub-metering",
+    "removed": [
+      "Sub_metering_1",
+      "Sub_metering_2",
+      "Sub_metering_3"
+    ],
+    "model": "LightGBM",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.3212561175952359,
+        "RMSE": 0.4625743076891198,
+        "R2": 0.5781380439431065,
+        "WAPE_pct": 33.57941117784544,
+        "bias": 0.010351028229057516,
+        "peak_MAE": 0.5049720334727273,
+        "peak_bias": -0.38228989857814166,
+        "n": 4981,
+        "train_s": 4.1689056000032
+      }
+    ]
+  },
+  {
+    "ablation": "- all sub-metering",
+    "removed": [
+      "Sub_metering_1",
+      "Sub_metering_2",
+      "Sub_metering_3"
+    ],
+    "model": "GRU",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.36399428415890456,
+        "RMSE": 0.5127670646841704,
+        "R2": 0.4816207704668203,
+        "WAPE_pct": 38.04663340156927,
+        "bias": 0.019954470115570284,
+        "peak_MAE": 0.5571815094426033,
+        "peak_bias": -0.3670412913837461,
+        "n": 4981,
+        "train_s": 1.2733187999983784,
+        "infer_s": 0.019913600001018494,
+        "epochs": 1
+      }
+    ]
+  },
+  {
+    "ablation": "- other electrical (reactive, voltage, intensity)",
+    "removed": [
+      "Global_reactive_power",
+      "Voltage",
+      "Global_intensity"
+    ],
+    "model": "LightGBM",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.29833207620593916,
+        "RMSE": 0.43660980212150324,
+        "R2": 0.6241675195751785,
+        "WAPE_pct": 31.183267510819565,
+        "bias": 0.0015994424857893707,
+        "peak_MAE": 0.48423441208096535,
+        "peak_bias": -0.3467048851626838,
+        "n": 4981,
+        "train_s": 5.822396499977913
+      }
+    ]
+  },
+  {
+    "ablation": "- other electrical (reactive, voltage, intensity)",
+    "removed": [
+      "Global_reactive_power",
+      "Voltage",
+      "Global_intensity"
+    ],
+    "model": "GRU",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.3699931345106212,
+        "RMSE": 0.51211398047252,
+        "R2": 0.48294039382084575,
+        "WAPE_pct": 38.673665391068866,
+        "bias": 0.04773423328552043,
+        "peak_MAE": 0.5323921537134139,
+        "peak_bias": -0.32490386683400335,
+        "n": 4981,
+        "train_s": 1.1058703000016976,
+        "infer_s": 0.01965329999802634,
+        "epochs": 1
+      }
+    ]
+  },
+  {
+    "ablation": "- added calendar (day of week, weekend, month, holiday)",
+    "removed": [
+      "dow_sin",
+      "dow_cos",
+      "weekend",
+      "month_sin",
+      "month_cos",
+      "holiday"
+    ],
+    "model": "LightGBM",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.2994382422205414,
+        "RMSE": 0.4405196254345559,
+        "R2": 0.6174062514199092,
+        "WAPE_pct": 31.298889911144048,
+        "bias": 0.0018925399259504658,
+        "peak_MAE": 0.48461623271006343,
+        "peak_bias": -0.34894758424616695,
+        "n": 4981,
+        "train_s": 11.061481899989303
+      }
+    ]
+  },
+  {
+    "ablation": "- added calendar (day of week, weekend, month, holiday)",
+    "removed": [
+      "dow_sin",
+      "dow_cos",
+      "weekend",
+      "month_sin",
+      "month_cos",
+      "holiday"
+    ],
+    "model": "GRU",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.36497859633079327,
+        "RMSE": 0.5105451784537519,
+        "R2": 0.4861034463093198,
+        "WAPE_pct": 38.149518985179704,
+        "bias": 0.04270882629986513,
+        "peak_MAE": 0.5463954904356348,
+        "peak_bias": -0.33183698726763317,
+        "n": 4981,
+        "train_s": 1.0604132999724243,
+        "infer_s": 0.022193400014657527,
+        "epochs": 1
+      }
+    ]
+  },
+  {
+    "ablation": "- all calendar (incl. hour of day)",
+    "removed": [
+      "hour_sin",
+      "hour_cos",
+      "dow_sin",
+      "dow_cos",
+      "weekend",
+      "month_sin",
+      "month_cos",
+      "holiday"
+    ],
+    "model": "LightGBM",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.3103084375432616,
+        "RMSE": 0.45456758789346563,
+        "R2": 0.5926157084977133,
+        "WAPE_pct": 32.435100984904864,
+        "bias": 0.002974212159633772,
+        "peak_MAE": 0.5078583748823143,
+        "peak_bias": -0.37510466767848916,
+        "n": 4981,
+        "train_s": 14.328000000008615
+      }
+    ]
+  },
+  {
+    "ablation": "- all calendar (incl. hour of day)",
+    "removed": [
+      "hour_sin",
+      "hour_cos",
+      "dow_sin",
+      "dow_cos",
+      "weekend",
+      "month_sin",
+      "month_cos",
+      "holiday"
+    ],
+    "model": "GRU",
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.3716823554004213,
+        "RMSE": 0.525980039374077,
+        "R2": 0.45456139454632627,
+        "WAPE_pct": 38.85023181182189,
+        "bias": 0.0122649595673526,
+        "peak_MAE": 0.5806802732421058,
+        "peak_bias": -0.3823378487428445,
+        "n": 4981,
+        "train_s": 1.011775100021623,
+        "infer_s": 0.018449499999405816,
+        "epochs": 1
+      }
+    ]
+  }
+]

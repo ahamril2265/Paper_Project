@@ -1,0 +1,240 @@
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\stage4.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  self.cal = torch.from_numpy(fr[CAL].to_numpy(np.float32)).to(DEV)
+test h 1 Naive MAE 0.3885
+test h 1 Seasonal naive MAE 0.515
+test h 1 Random forest MAE 0.3142
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 1 LightGBM MAE 0.2978
+test h 1 XGBoost MAE 0.3074
+test h 1 CatBoost MAE 0.3067
+test h 1 GRU MAE 0.361
+test h 1 LSTM MAE 0.3672
+test h 1 TCN MAE 0.3524
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:869: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\transformers\cuda\attention_backward.cu:902.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+test h 1 PatchTST-style Transformer MAE 0.3706
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 1 LightGBM quantile tau=0.5 MAE 0.2846
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 1 LightGBM asymmetric alpha=2 MAE 0.3105
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 1 LightGBM asymmetric alpha=4 MAE 0.3763
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 1 LightGBM peak-weighted beta=4 MAE 0.3341
+test h 1 GRU quantile tau=0.5 MAE 0.3471
+test h 1 GRU asymmetric alpha=2 MAE 0.3989
+test h 1 GRU asymmetric alpha=4 MAE 0.4699
+test h 1 GRU peak-weighted beta=4 MAE 0.4475
+test h 24 Naive MAE 0.515
+test h 24 Seasonal naive MAE 0.515
+test h 24 Random forest MAE 0.4315
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 24 LightGBM MAE 0.4261
+test h 24 XGBoost MAE 0.4278
+test h 24 CatBoost MAE 0.4189
+test h 24 GRU MAE 0.4466
+test h 24 LSTM MAE 0.4454
+test h 24 TCN MAE 0.4429
+test h 24 PatchTST-style Transformer MAE 0.4719
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 24 LightGBM quantile tau=0.5 MAE 0.3946
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 24 LightGBM asymmetric alpha=2 MAE 0.4658
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 24 LightGBM asymmetric alpha=4 MAE 0.5083
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test h 24 LightGBM peak-weighted beta=4 MAE 0.4982
+test h 24 GRU quantile tau=0.5 MAE 0.439
+test h 24 GRU asymmetric alpha=2 MAE 0.4945
+test h 24 GRU asymmetric alpha=4 MAE 0.5876
+test h 24 GRU peak-weighted beta=4 MAE 0.5716
+rolling 2008Q1 Naive 0.5171
+rolling 2008Q1 Seasonal naive 0.7781
+rolling 2008Q1 Random forest 0.4278
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2008Q1 LightGBM 0.4119
+rolling 2008Q1 XGBoost 0.4148
+rolling 2008Q1 CatBoost 0.4093
+rolling 2008Q1 GRU 0.5765
+rolling 2008Q1 LSTM 0.6249
+rolling 2008Q1 TCN 0.4814
+rolling 2008Q1 PatchTST-style Transformer 0.4832
+rolling 2008Q2 Naive 0.4547
+rolling 2008Q2 Seasonal naive 0.6722
+rolling 2008Q2 Random forest 0.4081
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2008Q2 LightGBM 0.4031
+rolling 2008Q2 XGBoost 0.4376
+rolling 2008Q2 CatBoost 0.454
+rolling 2008Q2 GRU 0.4493
+rolling 2008Q2 LSTM 0.4467
+rolling 2008Q2 TCN 0.4127
+rolling 2008Q2 PatchTST-style Transformer 0.4677
+rolling 2008Q3 Naive 0.3007
+rolling 2008Q3 Seasonal naive 0.4039
+rolling 2008Q3 Random forest 0.3751
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2008Q3 LightGBM 0.2852
+rolling 2008Q3 XGBoost 0.4331
+rolling 2008Q3 CatBoost 0.3136
+rolling 2008Q3 GRU 0.3411
+rolling 2008Q3 LSTM 0.3283
+rolling 2008Q3 TCN 0.3319
+rolling 2008Q3 PatchTST-style Transformer 0.3308
+rolling 2008Q4 Naive 0.4775
+rolling 2008Q4 Seasonal naive 0.7147
+rolling 2008Q4 Random forest 0.3928
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2008Q4 LightGBM 0.3785
+rolling 2008Q4 XGBoost 0.3893
+rolling 2008Q4 CatBoost 0.3872
+rolling 2008Q4 GRU 0.4583
+rolling 2008Q4 LSTM 0.4832
+rolling 2008Q4 TCN 0.4394
+rolling 2008Q4 PatchTST-style Transformer 0.4903
+rolling 2009Q1 Naive 0.5015
+rolling 2009Q1 Seasonal naive 0.7359
+rolling 2009Q1 Random forest 0.3953
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2009Q1 LightGBM 0.3892
+rolling 2009Q1 XGBoost 0.3791
+rolling 2009Q1 CatBoost 0.3713
+rolling 2009Q1 GRU 0.4689
+rolling 2009Q1 LSTM 0.4975
+rolling 2009Q1 TCN 0.4514
+rolling 2009Q1 PatchTST-style Transformer 0.5112
+rolling 2009Q2 Naive 0.4031
+rolling 2009Q2 Seasonal naive 0.5688
+rolling 2009Q2 Random forest 0.3246
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2009Q2 LightGBM 0.3079
+rolling 2009Q2 XGBoost 0.3148
+rolling 2009Q2 CatBoost 0.3139
+rolling 2009Q2 GRU 0.3854
+rolling 2009Q2 LSTM 0.3918
+rolling 2009Q2 TCN 0.3537
+rolling 2009Q2 PatchTST-style Transformer 0.429
+rolling 2009Q3 Naive 0.333
+rolling 2009Q3 Seasonal naive 0.4293
+rolling 2009Q3 Random forest 0.2947
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2009Q3 LightGBM 0.2794
+rolling 2009Q3 XGBoost 0.2854
+rolling 2009Q3 CatBoost 0.2797
+rolling 2009Q3 GRU 0.3264
+rolling 2009Q3 LSTM 0.3594
+rolling 2009Q3 TCN 0.2995
+rolling 2009Q3 PatchTST-style Transformer 0.3422
+rolling 2009Q4 Naive 0.481
+rolling 2009Q4 Seasonal naive 0.6963
+rolling 2009Q4 Random forest 0.3596
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2009Q4 LightGBM 0.3482
+rolling 2009Q4 XGBoost 0.3527
+rolling 2009Q4 CatBoost 0.353
+rolling 2009Q4 GRU 0.4216
+rolling 2009Q4 LSTM 0.4345
+rolling 2009Q4 TCN 0.4032
+rolling 2009Q4 PatchTST-style Transformer 0.4584
+rolling 2010Q1 Naive 0.467
+rolling 2010Q1 Seasonal naive 0.6936
+rolling 2010Q1 Random forest 0.3648
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2010Q1 LightGBM 0.3519
+rolling 2010Q1 XGBoost 0.3648
+rolling 2010Q1 CatBoost 0.3613
+rolling 2010Q1 GRU 0.4178
+rolling 2010Q1 LSTM 0.4289
+rolling 2010Q1 TCN 0.4085
+rolling 2010Q1 PatchTST-style Transformer 0.4264
+rolling 2010Q2 Naive 0.4015
+rolling 2010Q2 Seasonal naive 0.5463
+rolling 2010Q2 Random forest 0.3205
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2010Q2 LightGBM 0.3031
+rolling 2010Q2 XGBoost 0.3118
+rolling 2010Q2 CatBoost 0.3145
+rolling 2010Q2 GRU 0.3724
+rolling 2010Q2 LSTM 0.3784
+rolling 2010Q2 TCN 0.3569
+rolling 2010Q2 PatchTST-style Transformer 0.3825
+rolling 2010Q3 Naive 0.3148
+rolling 2010Q3 Seasonal naive 0.3983
+rolling 2010Q3 Random forest 0.2679
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2010Q3 LightGBM 0.2493
+rolling 2010Q3 XGBoost 0.2554
+rolling 2010Q3 CatBoost 0.2572
+rolling 2010Q3 GRU 0.3083
+rolling 2010Q3 LSTM 0.3061
+rolling 2010Q3 TCN 0.3089
+rolling 2010Q3 PatchTST-style Transformer 0.3189
+rolling 2010Q4 Naive 0.4771
+rolling 2010Q4 Seasonal naive 0.6254
+rolling 2010Q4 Random forest 0.3656
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rolling 2010Q4 LightGBM 0.3529
+rolling 2010Q4 XGBoost 0.3625
+rolling 2010Q4 CatBoost 0.3616
+rolling 2010Q4 GRU 0.4163
+rolling 2010Q4 LSTM 0.4109
+rolling 2010Q4 TCN 0.4007
+rolling 2010Q4 PatchTST-style Transformer 0.462
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+scaling 0.25 LightGBM 0.3097
+scaling 0.25 LSTM 0.4913
+scaling 0.25 PatchTST-style Transformer 0.3719
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+scaling 0.5 LightGBM 0.3007
+scaling 0.5 LSTM 0.3694
+scaling 0.5 PatchTST-style Transformer 0.3704
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+scaling 0.75 LightGBM 0.3017
+scaling 0.75 LSTM 0.3603
+scaling 0.75 PatchTST-style Transformer 0.3556
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+scaling 1.0 LightGBM 0.2978
+scaling 1.0 LSTM 0.3672
+scaling 1.0 PatchTST-style Transformer 0.3706
+Traceback (most recent call last):
+  File "C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\stage4.py", line 396, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\stage4.py", line 380, in main
+    part_resolution(out, seeds, max_epochs, d)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\stage4.py", line 331, in part_resolution
+    d = d_hourly if (freq == "1h" and d_hourly is not None) else Dataset(freq=freq)
+                                                                 ~~~~~~~^^^^^^^^^^^
+  File "C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\pipeline.py", line 143, in __init__
+    imputed, self.missing, a_split = impute_causal(hourly, self.bounds)
+                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\pipeline.py", line 105, in impute_causal
+    raise ValueError(f"{name}: leading NaNs cannot be filled causally")
+ValueError: train: leading NaNs cannot be filled causally

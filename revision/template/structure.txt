@@ -1,0 +1,147 @@
+[Title|None|16.0|None] Paper’s title should be the fewest possible words that accurately describe the content of the paper (Center, Bold, 16pt)
+[Normal|None||CENTER (1)] Abdel‑Rahman Hedar1,2, Patricia Melin3, Kennedy Okokpujie4 (10 pt)
+[Normal|None|8.0|CENTER (1)] 1Department of Computer Science, Faculty of Computers & Information, Assiut University, Assiut, Egypt (8 pt)
+[Normal|None|8.0|CENTER (1)] 2Department of Computer Science in Jamoum, Umm Al-Qura University, Makkah, Saudi Arabia
+[Normal|None|8.0|CENTER (1)] 3Division of Graduate Studies, Tijuana Institute of Technology, Tijuana, Mexico
+[Normal|None|8.0|CENTER (1)] 4Department of Electrical and Information Engineering, College of Engineering, Covenant University, Ota, Nigeria
+[Normal|None||None] INTRODUCTION (10 PT)
+[Normal|None||JUSTIFY (3)] The main text format consists of a flat left-right columns on A4 paper (quarto). The margin text from the left and top are 2.5 cm, right and bottom are 2 cm. The manuscript is writ
+[Normal|None||JUSTIFY (3)] The title of an article should consist of the fewest possible words that accurately describe the content of the paper. The title should be succinct and informative and no more than
+[Normal|None||JUSTIFY (3)] A concise and factual abstract is  required. The abstract should state briefly the purpose of the research, the principal results and major conclusions. An abstract is often presen
+[Normal|None||JUSTIFY (3)] Indexing and abstracting services depend on the accuracy of the title, extracting from it keywords useful in cross-referencing and computer searching. An improperly titled paper ma
+[Normal|None||JUSTIFY (3)] The Introduction section should provide: i) a clear background, ii) a clear statement of the problem, iii) the relevant literature on the subject, iv) the proposed approach or solu
+[Normal|None||JUSTIFY (3)] Literature review that has been done author used in the section "INTRODUCTION" to explain 
+the difference of the manuscript with other papers, that it is innovative, it are used in
+[Normal|None||None] METHOD (10 PT)
+[Normal|None||JUSTIFY (3)] Explaining the research chronologically, including the research design, research procedures (in the form of algorithms, Pseudocode, or other), how to test, and data acquisition [5]
+[Normal|None||CENTER (1)] Figure 1. Shows the flowchart of the AI-based models and experimental methods applied
+[Normal|None||CENTER (1)] (a)
+[Normal|None||CENTER (1)] (b)
+[Normal|None||CENTER (1)] Figure 2. The relationship of soil settlement and time for (a) SG1 and (b) SG2
+[Normal|None||CENTER (1)] Table 1. The performance of ...
+[Normal|None||None] RESULTS AND DISCUSSION (10 PT)
+[Normal|None||JUSTIFY (3)] In this section, it is explained the results of research and at the same time is given 
+the comprehensive discussion. Results can be presented in figures, graphs, tables and others
+[Normal|None||None] 3.1.  Sub section 1
+[Normal|None||JUSTIFY (3)] Equations should be placed at the center of the line and provided consecutively with equation numbers in parentheses flushed to the right margin, as in (1). The use of Microsoft Eq
+[Normal|None||None] )	(1)
+[Normal|None||None] All symbols that have been used in the equations should be defined in the following text.
+[Normal|None||None] 3.2.  Sub section 2
+[Normal|None||JUSTIFY (3)] Proper citation of other works should be made to avoid plagiarism. When referring to a reference item, please use the reference number as in [16] or [17] for multiple references. T
+[Normal|Times New Roman||None] 3.2.1. Subsub section 1
+[Normal|None||JUSTIFY (3)] yy
+
+[Normal|Times New Roman||None] 3.2.2. Subsub section 2
+[Normal|None||JUSTIFY (3)] zz
+[Normal|None||None] CONCLUSION (10 PT)
+[Normal|None||JUSTIFY (3)] Provide a statement that what is expected, as stated in the "INTRODUCTION" section can ultimately result in "RESULTS AND DISCUSSION" section, so there is compatibility. Moreover, t
+[Normal|None||JUSTIFY (3)] ACKNOWLEDGMENTS (if applicable) (10 PT)
+[Normal|None||JUSTIFY (3)] This section should acknowledge individuals who provided personal assistance to the work but do not meet the criteria for authorship, detailing their contributions. It is imperativ
+[Normal|None||JUSTIFY (3)] FUNDING INFORMATION (mandatory) (10 PT)
+[Normal|None||JUSTIFY (3)] This section should describe sources of funding agency that have supported the work. Authors should state how the research described in their article was funded, including grant nu
+[Normal|None||JUSTIFY (3)] AUTHOR CONTRIBUTIONS STATEMENT (mandatory) (10 PT)
+[Normal|None||JUSTIFY (3)] This journal uses the Contributor Roles Taxonomy (CRediT) to recognize individual author contributions, reduce authorship disputes, and facilitate collaboration. The recommended nu
+[Normal|None||JUSTIFY (3)] See the examples below:
+[Normal|None||JUSTIFY (3)] CONFLICT OF INTEREST STATEMENT (mandatory) (10 PT)
+[Normal|None||JUSTIFY (3)] To ensure fair and objective decision-making, authors must declare any associations that pose a conflict of interest (financial, personal, or professional) in connection with manus
+[Normal|None||JUSTIFY (3)] INFORMED CONSENT (if applicable) (10 PT)
+[Normal|None||JUSTIFY (3)] The protection of privacy is a legal right that must not be breached without individual informed consent. In cases where the identification of personal information is necessary for
+[Normal|None||JUSTIFY (3)] ETHICAL APPROVAL (if applicable) (10 PT)
+[Normal|None||JUSTIFY (3)] When papers talk about using people or animals, authors should make it clear that the research followed all national rules and institutional policies, and it was approved by the au
+[Normal|None||JUSTIFY (3)] DATA AVAILABILITY (mandatory) (10 PT)
+[Normal|None||JUSTIFY (3)] The data availability statement is a valuable link between a paper’s results and the supporting evidence. It is a brief statement about whether the authors of an article have made 
+[List Paragraph|Times New Roman|10.0|JUSTIFY (3)] The data that support the findings of this study are openly available in [repository name] at http://doi.org/[doi], reference number [reference number].
+[List Paragraph|Times New Roman|10.0|JUSTIFY (3)] The data that support the findings of this study will be available in [repository name] [URL / DOI link] following a [6 month] embargo from the date of publication to allow for the
+[List Paragraph|Times New Roman|10.0|JUSTIFY (3)] The data that support the findings of this study are available on request from the corresponding author, [initials, AB]. The data, which contain information that could compromise t
+[List Paragraph|Times New Roman|10.0|JUSTIFY (3)] Derived data supporting the findings of this study are available from the corresponding author [initials, AB] on request.
+[List Paragraph|Times New Roman|10.0|JUSTIFY (3)] The data that support the findings of this study are available from [third party]. Restrictions apply to the availability of these data, which were used under license for this stud
+[List Paragraph|Times New Roman|10.0|JUSTIFY (3)] The authors confirm that the data supporting the findings of this study are available within the article [and/or its supplementary materials].
+[List Paragraph|Times New Roman|10.0|JUSTIFY (3)] The data that support the findings of this study are available from the corresponding author, [initials, AB], upon reasonable request.
+[List Paragraph|Times New Roman|10.0|JUSTIFY (3)] Data availability is not applicable to this paper as no new data were created or analyzed in this study.
+[Normal|None||None] REFERENCES (10 PT)
+[Normal|None|8.0|JUSTIFY (3)] The main references are international journals and proceedings. All references should be to the most pertinent, up-to-date sources, and the minimum number of references should be 2
+[List Paragraph|Times New Roman|9.0|JUSTIFY (3)] Journal/Periodicals
+[Default|None|8.0|JUSTIFY (3)] Basic Format: 
+[Normal|None|8.0|JUSTIFY (3)] J. K. Author, “Title of paper,” Abbrev. Title of Journal/Periodical, vol. x, no. x, pp. xxx-xxx, Abbrev. Month, year, doi: xxx. 
+[Default|None|8.0|JUSTIFY (3)] Examples: 
+[Default|None|8.0|JUSTIFY (3)] M. M. Chiampi and L. L. Zilberti, “Induction of electric field in human bodies moving near MRI: An efficient BEM computational procedure,” IEEE Trans. Biomed. Eng., vol. 58, pp. 27
+[Default|None|8.0|JUSTIFY (3)] R. Fardel, M. Nagel, F. Nuesch, T. Lippert, and A. Wokaun, “Fabrication of organic light emitting diode pixels by laser-assisted forward transfer,” Appl. Phys. Lett., vol. 91, no. 
+[List Paragraph|Times New Roman|9.0|JUSTIFY (3)] Conference Proceedings 
+[Default|None|8.0|JUSTIFY (3)] Basic Format: 
+[Normal|None|8.0|JUSTIFY (3)] J. K. Author, “Title of paper,” in Abbreviated Name of Conf., (location of conference is optional), year, pp. xxx–xxx, doi: xxx. 
+[Default|None|8.0|JUSTIFY (3)] Examples: 
+[Default|None|8.0|JUSTIFY (3)] G. Veruggio, “The EURON roboethics roadmap,” in Proc. Humanoids ’06: 6th IEEE-RAS Int. Conf. Humanoid Robots, 2006, pp. 612–617, doi: 10.1109/ICHR.2006.321337. 
+[Default|None|8.0|JUSTIFY (3)] J. Zhao, G. Sun, G. H. Loh, and Y. Xie, “Energy-efficient GPU design with reconfigurable in-package graphics memory,” in Proc. ACM/IEEE Int. Symp. Low Power Electron. Design (ISLPE
+[List Paragraph|Times New Roman|9.0|JUSTIFY (3)] Book
+[Default|None|8.0|JUSTIFY (3)] Basic Format: 
+[Normal|None|8.0|JUSTIFY (3)] J. K. Author, “Title of chapter in the book,” in Title of His Published Book, X. Editor, Ed., xth ed. City of Publisher, State (only U.S.), Country: Abbrev. of Publisher, year, ch.
+[Normal|None|8.0|JUSTIFY (3)] Examples:
+[Default|None|8.0|JUSTIFY (3)] A. Taflove, Computational Electrodynamics: The Finite-Difference Time-Domain Method in Computational Electrodynamics II, vol. 3, 2nd ed. Norwood, MA, USA: Artech House, 1996. 
+[Default|None|8.0|JUSTIFY (3)] R. L. Myer, “Parametric oscillators and nonlinear materials,” in Nonlinear Optics, vol. 4, P. G. Harper and B. S. Wherret, Eds., San Francisco, CA, USA: Academic, 1977, pp. 47–160.
+[List Paragraph|Times New Roman|9.0|JUSTIFY (3)] M. Theses (B.S., M.S.) and Dissertations (Ph.D.) 
+[Default|None|8.0|JUSTIFY (3)] Basic Format: 
+[Default|None|8.0|JUSTIFY (3)] J. K. Author, “Title of thesis,” M.S. thesis, Abbrev. Dept., Abbrev. Univ., City of Univ., Abbrev. State, year. 
+[Default|None|8.0|JUSTIFY (3)] J. K. Author, “Title of dissertation,” Ph.D. dissertation, Abbrev. Dept., Abbrev. Univ., City of Univ., Abbrev. State, year. 
+[Default|None|8.0|JUSTIFY (3)] Examples: 
+[Default|None|8.0|JUSTIFY (3)] J. O. Williams, “Narrow-band analyzer,” Ph.D. dissertation, Dept. Elect. Eng., Harvard Univ., Cambridge, MA, USA, 1993. 
+[Default|None|8.0|JUSTIFY (3)] N. Kawasaki, “Parametric study of thermal and chemical nonequilibrium nozzle flow,” M.S. thesis, Dept. Electron. Eng., Osaka Univ., Osaka, Japan, 1993. 
+[Normal|None|8.0|None] *In the reference list, however, list all the authors for up to six authors. Use et al. only if: 1) The names are not given and 2) List of authors more than 6. Example: J. D. Bella
+[Normal|None|9.0|JUSTIFY (3)] See the examples:
+[Normal|None||JUSTIFY (3)] REFERENCES
+[Normal|None|8.0|JUSTIFY (3)] [1]	T. S. Ustun, C. Ozansoy, and A. Zayegh, “Recent developments in microgrids and example cases around the world—A review,” Renew. Sustain. Energy Rev., vol. 15, no. 8, pp. 4030–4
+[Normal|None|8.0|JUSTIFY (3)] [2]	D. Salomonsson, L. Soder, and A. Sannino, “Protection of Low-Voltage DC Microgrids,” IEEE Trans. Power Deliv., vol. 24, no. 3, pp. 1045–1053, Jul. 2009, doi: 10.1109/TPWRD.2009
+[Normal|None|8.0|JUSTIFY (3)] [3]	S. Chakraborty and M. G. Simoes, “Experimental Evaluation of Active Filtering in a Single-Phase High-Frequency AC Microgrid,” IEEE Trans. Energy Convers., vol. 24, no. 3, pp. 6
+[Normal|None|8.0|JUSTIFY (3)] [4]	S. A. Hosseini, H. A. Abyaneh, S. H. H. Sadeghi, F. Razavi, and A. Nasiri, “An overview of microgrid protection methods and the factors involved,” Renew. Sustain. Energy Rev., 
+[Normal|None|8.0|JUSTIFY (3)] [5]	S. Chen, N. Tai, C. Fan, J. Liu, and S. Hong, “Sequence‐component‐based current differential protection for transmission lines connected with IIGs,” IET Gener. Transm. Distrib.
+[Normal|None|8.0|JUSTIFY (3)] [6]	S. Parhizi, H. Lotfi, A. Khodaei, and S. Bahramirad, “State of the Art in Research on Microgrids: A Review,” IEEE Access, vol. 3, pp. 890–925, 2015, doi: 10.1109/ACCESS.2015.24
+[Normal|None|8.0|JUSTIFY (3)] [7]	S. Chowdhury, S. P. Chowdhury, and P. Crossley, Microgrids and Active Distribution Networks. Institution of Engineering and Technology, 2009.
+[Normal|None|8.0|JUSTIFY (3)] [8]	R. Ndou, J. I. Fadiran, S. Chowdhury, and S. P. Chowdhury, “Performance comparison of voltage and frequency based loss of grid protection schemes for microgrids,” in 2013 IEEE 
+[Normal|None|8.0|JUSTIFY (3)] [9]	S. Liu, T. Bi, A. Xue, and Q. Yang, “Fault analysis of different kinds of distributed generators,” in 2013 IEEE Power & Energy Soc. Gen. Meeting, Jul. 2011, pp. 1–6, doi: 10.11
+[Normal|None|8.0|JUSTIFY (3)] [10]	K. Jennett, F. Coffele, and C. Booth, “Comprehensive and quantitative analysis of protection problems associated with increasing penetration of inverter-interfaced DG,” in 11t
+[Normal|None|8.0|JUSTIFY (3)] [11]	P. T. Manditereza and R. Bansal, “Renewable distributed generation: The hidden challenges – A review from the protection perspective,” Renew. Sustain. Energy Rev., vol. 58, pp
+[Normal|None|8.0|JUSTIFY (3)] [12]	D. M. Bui, S.-L. Chen, K.-Y. Lien, Y.-R. Chang, Y.-D. Lee, and J.-L. Jiang, “Investigation on transient behaviours of a uni-grounded low-voltage AC microgrid and evaluation on
+[Normal|None|8.0|JUSTIFY (3)] [13]	T. N. Boutsika and S. A. Papathanassiou, “Short-circuit calculations in networks with distributed generation,” Electr. Power Syst. Res., vol. 78, no. 7, pp. 1181–1191, Jul. 20
+[Normal|None|8.0|JUSTIFY (3)] [14]	H. Margossian, G. Deconinck, and J. Sachau, “Distribution network protection considering grid code requirements for distributed generation,” IET Gener. Transm. Distrib., vol. 
+[Normal|None|8.0|JUSTIFY (3)] [15]	O. Núñez-Mata, R. Palma-Behnke, F. Valencia, A. Urrutia-Molina, P. Mendoza-Araya, and G. Jiménez-Estévez, “Coupling an adaptive protection system with an energy management sys
+[Normal|None|8.0|JUSTIFY (3)] [16]	M. Brucoli and T. C. Green, “Fault behaviour in islanded microgrids,” in Proc. 19th Int. Conf. Electricity Distribution, CIRED, 2007, pp. 0548-(1-4).
+[Normal|None|8.0|JUSTIFY (3)] [17]	I. K. Tarsi, A. Sheikholeslami, T. Barforoushi, and S. M. B. Sadati, “Investigating impacts of distributed generation on distribution networks reliability: A mathematical mode
+[Normal|None|8.0|JUSTIFY (3)] [18]	L. K. Kumpulainen and K. T. Kauhaniemi, “Analysis of the impact of distributed generation on automatic reclosing,” in IEEE PES Power Syst. Conf. Exposition, 2004., pp. 1152–11
+[Normal|None|8.0|JUSTIFY (3)] [19]	A. A. Memon and K. Kauhaniemi, “A critical review of AC Microgrid protection issues and available solutions,” Electr. Power Syst. Res., vol. 129, pp. 23–31, Dec. 2015, doi: 10
+[Normal|None|8.0|JUSTIFY (3)] [20]	H. A. Abdel-Ghany, A. M. Azmy, N. I. Elkalashy, and E. M. Rashad, “Optimizing DG penetration in distribution networks concerning protection schemes and technical impact,” Elec
+[Normal|None|8.0|JUSTIFY (3)] [21]	S. Chaitusaney and A. Yokoyama, “An Appropriate Distributed Generation Sizing Considering Recloser-Fuse Coordination,” in 2005 IEEE/PES Transm. & Distrib. Conf. Exposition: As
+[Normal|None|8.0|JUSTIFY (3)] [22]	H. H. Zeineldin, Y. A.-R. I. Mohamed, V. Khadkikar, and V. R. Pandi, “A Protection Coordination Index for Evaluating Distributed Generation Impacts on Protection for Meshed Di
+[Normal|None|8.0|JUSTIFY (3)] [23]	D. Eltigani and S. Masri, “Challenges of integrating renewable energy sources to smart grids: A review,” Renew. Sustain. Energy Rev., vol. 52, pp. 770–780, Dec. 2015, doi: 10.
+[Normal|None|8.0|JUSTIFY (3)] [24]	M. M. Eissa (SIEEE), “Protection techniques with renewable resources and smart grids—A survey,” Renew. Sustain. Energy Rev., vol. 52, pp. 1645–1667, Dec. 2015, doi: 10.1016/j.
+[Normal|None|8.0|JUSTIFY (3)] [25]	A. Oudalov et al., “Novel Protection Systems for Microgrids,” 2009. [Online]. Available: http://www.microgrids.eu/documents/688.pdf.
+[Normal|None||None] BIOGRAPHIES OF AUTHORS (10 PT) 
+[Normal|None||JUSTIFY (3)] In this section, authors are required to provide their professional biography, which should include their academic background, current position, research interests, and any signifi
+[Normal|None||JUSTIFY (3)] Required Information:
+[Normal|None||JUSTIFY (3)] Full name: Include the author's full name as it appears in official records. If preferred, authors may use the format consistent with his/her Scopus profile.
+[Normal|None||JUSTIFY (3)] Email address for each author: Provide the author's professional email address to facilitate correspondence.
+[Normal|None||JUSTIFY (3)] Social media account:
+[Normal|None||JUSTIFY (3)] ORCiD iD: This is a mandatory. Each author must include their ORCID iD (https://orcid.org/), which helps link his/her research output to their identity.
+[Normal|None||JUSTIFY (3)] Google Scholar Profile: Include the link to the author's Google Scholar profile. If the author does not have a Google Scholar profile, they may create a new one and include the lin
+[Normal|None||JUSTIFY (3)] Scopus Author ID: If available, include the Scopus Author ID to enhance visibility on Scopus.
+[Normal|None||JUSTIFY (3)] Web of Science (WoS) ResearcherID: Include the Web of Science ResearcherID. If the author does not have a WoS profile, they may create a new one and include the link.
+[Normal|None||JUSTIFY (3)] Brief biography: Provide a concise overview of the author's academic background, research interests, notable publications, and contributions to the current paper. This should be no
+[Normal|None||JUSTIFY (3)] Professional achievements: If available, mention any important awards, recognition, or research projects the author has been involved in.
+[Normal|None||JUSTIFY (3)] Photo Submission: Authors must submit a clear, professional headshot (3x4 cm). The photo should be of high quality, well-lit, and not blurry. Avoid using photos that are overly cas
+[Normal|None||JUSTIFY (3)] Below is an example of how to format the biography section for each author:
+[Normal|None||JUSTIFY (3)] BIOGRAPHIES OF AUTHORS (10 PT) 
+TABLES 6
+5 x 3 ['Article Info', '', 'ABSTRACT (10 PT)']
+4 x 3 ['Variable', 'Speed (rpm)', 'Power (kW)']
+6 x 15 ['Name of Author', 'C', 'M', 'So', 'Va', 'Fo', 'I', 'R', 'D', 'O', 'E', 'Vi', 'Su', 'P', 'Fu']
+1 x 3 ['C\t: \tConceptualization\nM\t: \tMethodology\nSo\t: \tSoft', 'I\t: \tInvestigation\nR\t: \tResources\nD\t:\tData Curatio', 'Vi\t: \tVisualization\nSu\t: \tSupervision\nP\t: \tProject']
+4 x 15 ['Name of Author', 'C', 'M', 'So', 'Va', 'Fo', 'I', 'R', 'D', 'O', 'E', 'Vi', 'Su', 'P', 'Fu']
+5 x 2 ['', 'Abdel‑Rahman Hedar     holds a Doctor of Informati']
+['C\t: \tConceptualization\nM\t: \tMethodology\nSo\t: \tSoftware\nVa\t: \tValidation\nFo\t: \tFo', 'I\t: \tInvestigation\nR\t: \tResources\nD\t:\tData Curation\nO\t:\tWriting - Original Draft', 'Vi\t: \tVisualization\nSu\t: \tSupervision\nP\t: \tProject administration\nFu\t: \tFunding ']
+['Name of Author', 'C', 'M', 'So', 'Va', 'Fo', 'I', 'R', 'D', 'O', 'E', 'Vi', 'Su', 'P', 'Fu']
+['Abdel‑Rahman Hedar', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+['Patricia Melin', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+['Kennedy Okokpujie', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+['', 'Abdel‑Rahman Hedar     holds a Doctor of Informatics degree from Kyoto Universit']
+['', '']
+['', 'Patricia Melin     received the D.Sc. degree (Doctor Habilitatus D.Sc.) in compu']
+['', '']
+['', 'Dr. Kennedy Okokpujie     holds a Bachelor of Engineering (B.Eng.) in Electrical']

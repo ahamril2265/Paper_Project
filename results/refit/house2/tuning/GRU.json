@@ -1,0 +1,16 @@
+{
+  "model": "GRU",
+  "n_trials": 50,
+  "n_pruned": 18,
+  "best_trial": 49,
+  "best_val_MAE": 0.31406039060338775,
+  "best_params": {
+    "lr": 0.0005591050601065645,
+    "batch": 64,
+    "dropout": 0.0012016425076678203,
+    "weight_decay": 6.721510376240218e-05,
+    "hidden": 128,
+    "layers": 2
+  },
+  "wall_s": 113.72993660002248
+}

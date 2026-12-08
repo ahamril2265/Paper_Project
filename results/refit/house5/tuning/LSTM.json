@@ -1,0 +1,16 @@
+{
+  "model": "LSTM",
+  "n_trials": 50,
+  "n_pruned": 1,
+  "best_trial": 31,
+  "best_val_MAE": 0.2987973103008394,
+  "best_params": {
+    "lr": 0.0028987894574512554,
+    "batch": 128,
+    "dropout": 0.10084076584285576,
+    "weight_decay": 0.00039177469237919245,
+    "hidden": 128,
+    "layers": 1
+  },
+  "wall_s": 129.05331490000026
+}

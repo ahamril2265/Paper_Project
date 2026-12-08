@@ -1,0 +1,11 @@
+{
+  "fit_data": "train+val targets, first 85% fit / last 15% early stopping",
+  "scaler": "fitted on train+val rows",
+  "test_targets": {
+    "1": 4981,
+    "24": 4981
+  },
+  "hyperparameters": "Stage 2 best (tuned at h=1) reused for every horizon",
+  "peak_threshold_training": "P75 of train+val targets for each horizon",
+  "dm": "absolute-error loss, HAC variance with lag h-1, HLN correction, t(n-1), two-sided; per seed"
+}

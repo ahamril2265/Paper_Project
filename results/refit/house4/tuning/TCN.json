@@ -1,0 +1,17 @@
+{
+  "model": "TCN",
+  "n_trials": 50,
+  "n_pruned": 16,
+  "best_trial": 38,
+  "best_val_MAE": 0.098739041776976,
+  "best_params": {
+    "lr": 0.0009108105116337676,
+    "batch": 64,
+    "dropout": 0.27758406498769683,
+    "weight_decay": 9.986277448761842e-06,
+    "channels": 64,
+    "kernel": 3,
+    "blocks": 5
+  },
+  "wall_s": 356.2352972999797
+}

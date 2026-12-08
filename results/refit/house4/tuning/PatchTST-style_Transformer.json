@@ -1,0 +1,19 @@
+{
+  "model": "PatchTST-style Transformer",
+  "n_trials": 50,
+  "n_pruned": 5,
+  "best_trial": 43,
+  "best_val_MAE": 0.0978379990573621,
+  "best_params": {
+    "lr": 0.002630629029631124,
+    "batch": 128,
+    "dropout": 0.3140572131786608,
+    "weight_decay": 6.928175334672612e-05,
+    "patch": 3,
+    "d_model": 32,
+    "heads": 4,
+    "enc_layers": 2,
+    "ff": 64
+  },
+  "wall_s": 219.61414710001554
+}

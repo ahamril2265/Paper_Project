@@ -1,0 +1,843 @@
+House 1
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-10-09 13:00:00", "end": "2014-12-30 18:00:00", "hours": 10734, "hours_imputed": 1186, "pct_imputed": 11.049, "longest_imputed_gap_hours": 998}, "val": {"start": "2014-12-30 19:00:00", "end": "2015-04-05 14:00:00", "hours": 2300, "hours_imputed": 187, "pct_imputed": 8.13, "longest_imputed_gap_hours": 61}, "test": {"start": "2015-04-05 15:00:00", "end": "2015-07-10 11:00:00", "hours": 2301, "hours_imputed": 482, "pct_imputed": 20.947, "longest_imputed_gap_hours": 207}}
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:148: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  self.cal = torch.from_numpy(fr[CAL].to_numpy(np.float32)).to(DEV)
+  tuned Random forest: val MAE 0.2030 (65 s)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tuned LightGBM: val MAE 0.2108 (14 s)
+  tuned XGBoost: val MAE 0.2040 (9 s)
+=== resume Fri Dec  4 11:53:42 IST 2026
+House 1
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-10-09 13:00:00", "end": "2014-12-30 18:00:00", "hours": 10734, "hours_imputed": 1186, "pct_imputed": 11.049, "longest_imputed_gap_hours": 998}, "val": {"start": "2014-12-30 19:00:00", "end": "2015-04-05 14:00:00", "hours": 2300, "hours_imputed": 187, "pct_imputed": 8.13, "longest_imputed_gap_hours": 61}, "test": {"start": "2015-04-05 15:00:00", "end": "2015-07-10 11:00:00", "hours": 2301, "hours_imputed": 482, "pct_imputed": 20.947, "longest_imputed_gap_hours": 207}}
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:148: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  self.cal = torch.from_numpy(fr[CAL].to_numpy(np.float32)).to(DEV)
+  tuned CatBoost: val MAE 0.2048 (298 s)
+  tuned GRU: val MAE 0.2226 (101 s)
+  tuned LSTM: val MAE 0.2211 (120 s)
+  tuned TCN: val MAE 0.2213 (225 s)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:869: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\transformers\cuda\attention_backward.cu:902.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  tuned PatchTST-style Transformer: val MAE 0.2290 (229 s)
+  test h=1 Naive: MAE 0.1869
+  test h=1 Seasonal naive: MAE 0.1814
+  test h=1 Random forest: MAE 0.1508
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM: MAE 0.1517
+  test h=1 XGBoost: MAE 0.1531
+  test h=1 CatBoost: MAE 0.1510
+  test h=1 GRU: MAE 0.1647
+  test h=1 LSTM: MAE 0.1571
+  test h=1 TCN: MAE 0.1627
+  test h=1 PatchTST-style Transformer: MAE 0.1594
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM quantile tau=0.5: MAE 0.1306
+  test h=24 Naive: MAE 0.1814
+  test h=24 Seasonal naive: MAE 0.1814
+  test h=24 Random forest: MAE 0.1637
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM: MAE 0.1607
+  test h=24 XGBoost: MAE 0.1646
+  test h=24 CatBoost: MAE 0.1580
+  test h=24 GRU: MAE 0.1611
+  test h=24 LSTM: MAE 0.1607
+  test h=24 TCN: MAE 0.1664
+  test h=24 PatchTST-style Transformer: MAE 0.1777
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM quantile tau=0.5: MAE 0.1399
+House 2
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-09-17 22:00:00", "end": "2014-11-24 02:00:00", "hours": 10373, "hours_imputed": 3114, "pct_imputed": 30.02, "longest_imputed_gap_hours": 1489}, "val": {"start": "2014-11-24 03:00:00", "end": "2015-02-24 17:00:00", "hours": 2223, "hours_imputed": 85, "pct_imputed": 3.824, "longest_imputed_gap_hours": 58}, "test": {"start": "2015-02-24 18:00:00", "end": "2015-05-28 08:00:00", "hours": 2223, "hours_imputed": 414, "pct_imputed": 18.623, "longest_imputed_gap_hours": 207}}
+  tuned Random forest: val MAE 0.3081 (59 s)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tuned LightGBM: val MAE 0.3031 (43 s)
+  tuned XGBoost: val MAE 0.2947 (30 s)
+  tuned CatBoost: val MAE 0.3012 (462 s)
+  tuned GRU: val MAE 0.3141 (114 s)
+  tuned LSTM: val MAE 0.3166 (73 s)
+  tuned TCN: val MAE 0.3228 (132 s)
+  tuned PatchTST-style Transformer: val MAE 0.3441 (252 s)
+  test h=1 Naive: MAE 0.3154
+  test h=1 Seasonal naive: MAE 0.4565
+  test h=1 Random forest: MAE 0.2543
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM: MAE 0.2507
+  test h=1 XGBoost: MAE 0.2552
+  test h=1 CatBoost: MAE 0.2457
+  test h=1 GRU: MAE 0.2558
+  test h=1 LSTM: MAE 0.2673
+  test h=1 TCN: MAE 0.2695
+  test h=1 PatchTST-style Transformer: MAE 0.2789
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM quantile tau=0.5: MAE 0.2417
+  test h=24 Naive: MAE 0.4565
+  test h=24 Seasonal naive: MAE 0.4565
+  test h=24 Random forest: MAE 0.3473
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM: MAE 0.3534
+  test h=24 XGBoost: MAE 0.3518
+  test h=24 CatBoost: MAE 0.3470
+  test h=24 GRU: MAE 0.3508
+  test h=24 LSTM: MAE 0.3501
+  test h=24 TCN: MAE 0.3521
+  test h=24 PatchTST-style Transformer: MAE 0.3675
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM quantile tau=0.5: MAE 0.3286
+House 3
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-09-25 19:00:00", "end": "2014-11-30 00:00:00", "hours": 10326, "hours_imputed": 1217, "pct_imputed": 11.786, "longest_imputed_gap_hours": 998}, "val": {"start": "2014-11-30 01:00:00", "end": "2015-03-02 05:00:00", "hours": 2213, "hours_imputed": 25, "pct_imputed": 1.13, "longest_imputed_gap_hours": 25}, "test": {"start": "2015-03-02 06:00:00", "end": "2015-06-02 10:00:00", "hours": 2213, "hours_imputed": 403, "pct_imputed": 18.211, "longest_imputed_gap_hours": 207}}
+  tuned Random forest: val MAE 0.3415 (59 s)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tuned LightGBM: val MAE 0.3394 (21 s)
+  tuned XGBoost: val MAE 0.3494 (111 s)
+  tuned CatBoost: val MAE 0.3394 (1090 s)
+  tuned GRU: val MAE 0.3603 (115 s)
+  tuned LSTM: val MAE 0.3495 (125 s)
+  tuned TCN: val MAE 0.3512 (299 s)
+  tuned PatchTST-style Transformer: val MAE 0.3657 (234 s)
+  test h=1 Naive: MAE 0.3116
+  test h=1 Seasonal naive: MAE 0.3900
+  test h=1 Random forest: MAE 0.2697
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM: MAE 0.2604
+  test h=1 XGBoost: MAE 0.2585
+  test h=1 CatBoost: MAE 0.2712
+  test h=1 GRU: MAE 0.2730
+  test h=1 LSTM: MAE 0.2793
+  test h=1 TCN: MAE 0.2792
+  test h=1 PatchTST-style Transformer: MAE 0.2997
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM quantile tau=0.5: MAE 0.2405
+  test h=24 Naive: MAE 0.3900
+  test h=24 Seasonal naive: MAE 0.3900
+  test h=24 Random forest: MAE 0.3615
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM: MAE 0.3724
+  test h=24 XGBoost: MAE 0.3710
+  test h=24 CatBoost: MAE 0.3645
+  test h=24 GRU: MAE 0.3739
+  test h=24 LSTM: MAE 0.3864
+  test h=24 TCN: MAE 0.3837
+  test h=24 PatchTST-style Transformer: MAE 0.3884
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM quantile tau=0.5: MAE 0.2860
+House 4
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-10-11 10:00:00", "end": "2014-12-29 04:00:00", "hours": 10651, "hours_imputed": 1285, "pct_imputed": 12.065, "longest_imputed_gap_hours": 400}, "val": {"start": "2014-12-29 05:00:00", "end": "2015-04-03 06:00:00", "hours": 2282, "hours_imputed": 106, "pct_imputed": 4.645, "longest_imputed_gap_hours": 55}, "test": {"start": "2015-04-03 07:00:00", "end": "2015-07-07 09:00:00", "hours": 2283, "hours_imputed": 694, "pct_imputed": 30.399, "longest_imputed_gap_hours": 207}}
+  tuned Random forest: val MAE 0.1026 (61 s)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tuned LightGBM: val MAE 0.0987 (11 s)
+  tuned XGBoost: val MAE 0.0997 (17 s)
+  tuned CatBoost: val MAE 0.0990 (188 s)
+  tuned GRU: val MAE 0.0993 (104 s)
+  tuned LSTM: val MAE 0.0994 (162 s)
+=== resume Sun Dec  6 14:56:40 IST 2026
+House 1
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-10-09 13:00:00", "end": "2014-12-30 18:00:00", "hours": 10734, "hours_imputed": 1186, "pct_imputed": 11.049, "longest_imputed_gap_hours": 998}, "val": {"start": "2014-12-30 19:00:00", "end": "2015-04-05 14:00:00", "hours": 2300, "hours_imputed": 187, "pct_imputed": 8.13, "longest_imputed_gap_hours": 61}, "test": {"start": "2015-04-05 15:00:00", "end": "2015-07-10 11:00:00", "hours": 2301, "hours_imputed": 482, "pct_imputed": 20.947, "longest_imputed_gap_hours": 207}}
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:148: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  self.cal = torch.from_numpy(fr[CAL].to_numpy(np.float32)).to(DEV)
+House 2
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-09-17 22:00:00", "end": "2014-11-24 02:00:00", "hours": 10373, "hours_imputed": 3114, "pct_imputed": 30.02, "longest_imputed_gap_hours": 1489}, "val": {"start": "2014-11-24 03:00:00", "end": "2015-02-24 17:00:00", "hours": 2223, "hours_imputed": 85, "pct_imputed": 3.824, "longest_imputed_gap_hours": 58}, "test": {"start": "2015-02-24 18:00:00", "end": "2015-05-28 08:00:00", "hours": 2223, "hours_imputed": 414, "pct_imputed": 18.623, "longest_imputed_gap_hours": 207}}
+House 3
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-09-25 19:00:00", "end": "2014-11-30 00:00:00", "hours": 10326, "hours_imputed": 1217, "pct_imputed": 11.786, "longest_imputed_gap_hours": 998}, "val": {"start": "2014-11-30 01:00:00", "end": "2015-03-02 05:00:00", "hours": 2213, "hours_imputed": 25, "pct_imputed": 1.13, "longest_imputed_gap_hours": 25}, "test": {"start": "2015-03-02 06:00:00", "end": "2015-06-02 10:00:00", "hours": 2213, "hours_imputed": 403, "pct_imputed": 18.211, "longest_imputed_gap_hours": 207}}
+House 4
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-10-11 10:00:00", "end": "2014-12-29 04:00:00", "hours": 10651, "hours_imputed": 1285, "pct_imputed": 12.065, "longest_imputed_gap_hours": 400}, "val": {"start": "2014-12-29 05:00:00", "end": "2015-04-03 06:00:00", "hours": 2282, "hours_imputed": 106, "pct_imputed": 4.645, "longest_imputed_gap_hours": 55}, "test": {"start": "2015-04-03 07:00:00", "end": "2015-07-07 09:00:00", "hours": 2283, "hours_imputed": 694, "pct_imputed": 30.399, "longest_imputed_gap_hours": 207}}
+  tuned TCN: val MAE 0.0987 (356 s)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:869: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\transformers\cuda\attention_backward.cu:902.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  tuned PatchTST-style Transformer: val MAE 0.0978 (220 s)
+  test h=1 Naive: MAE 0.1649
+  test h=1 Seasonal naive: MAE 0.1553
+  test h=1 Random forest: MAE 0.1042
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM: MAE 0.1013
+  test h=1 XGBoost: MAE 0.1012
+  test h=1 CatBoost: MAE 0.1013
+  test h=1 GRU: MAE 0.1080
+  test h=1 LSTM: MAE 0.1090
+  test h=1 TCN: MAE 0.1076
+  test h=1 PatchTST-style Transformer: MAE 0.1080
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM quantile tau=0.5: MAE 0.0959
+  test h=24 Naive: MAE 0.1553
+  test h=24 Seasonal naive: MAE 0.1553
+  test h=24 Random forest: MAE 0.1196
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM: MAE 0.1176
+  test h=24 XGBoost: MAE 0.1181
+  test h=24 CatBoost: MAE 0.1170
+  test h=24 GRU: MAE 0.1172
+  test h=24 LSTM: MAE 0.1158
+=== resume Tue Dec  8 18:42:12 IST 2026
+House 1
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-10-09 13:00:00", "end": "2014-12-30 18:00:00", "hours": 10734, "hours_imputed": 1186, "pct_imputed": 11.049, "longest_imputed_gap_hours": 998}, "val": {"start": "2014-12-30 19:00:00", "end": "2015-04-05 14:00:00", "hours": 2300, "hours_imputed": 187, "pct_imputed": 8.13, "longest_imputed_gap_hours": 61}, "test": {"start": "2015-04-05 15:00:00", "end": "2015-07-10 11:00:00", "hours": 2301, "hours_imputed": 482, "pct_imputed": 20.947, "longest_imputed_gap_hours": 207}}
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:148: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  self.cal = torch.from_numpy(fr[CAL].to_numpy(np.float32)).to(DEV)
+House 2
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-09-17 22:00:00", "end": "2014-11-24 02:00:00", "hours": 10373, "hours_imputed": 3114, "pct_imputed": 30.02, "longest_imputed_gap_hours": 1489}, "val": {"start": "2014-11-24 03:00:00", "end": "2015-02-24 17:00:00", "hours": 2223, "hours_imputed": 85, "pct_imputed": 3.824, "longest_imputed_gap_hours": 58}, "test": {"start": "2015-02-24 18:00:00", "end": "2015-05-28 08:00:00", "hours": 2223, "hours_imputed": 414, "pct_imputed": 18.623, "longest_imputed_gap_hours": 207}}
+House 3
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-09-25 19:00:00", "end": "2014-11-30 00:00:00", "hours": 10326, "hours_imputed": 1217, "pct_imputed": 11.786, "longest_imputed_gap_hours": 998}, "val": {"start": "2014-11-30 01:00:00", "end": "2015-03-02 05:00:00", "hours": 2213, "hours_imputed": 25, "pct_imputed": 1.13, "longest_imputed_gap_hours": 25}, "test": {"start": "2015-03-02 06:00:00", "end": "2015-06-02 10:00:00", "hours": 2213, "hours_imputed": 403, "pct_imputed": 18.211, "longest_imputed_gap_hours": 207}}
+House 4
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-10-11 10:00:00", "end": "2014-12-29 04:00:00", "hours": 10651, "hours_imputed": 1285, "pct_imputed": 12.065, "longest_imputed_gap_hours": 400}, "val": {"start": "2014-12-29 05:00:00", "end": "2015-04-03 06:00:00", "hours": 2282, "hours_imputed": 106, "pct_imputed": 4.645, "longest_imputed_gap_hours": 55}, "test": {"start": "2015-04-03 07:00:00", "end": "2015-07-07 09:00:00", "hours": 2283, "hours_imputed": 694, "pct_imputed": 30.399, "longest_imputed_gap_hours": 207}}
+  test h=24 TCN: MAE 0.1181
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\torch\autograd\graph.py:869: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\transformers\cuda\attention_backward.cu:902.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  test h=24 PatchTST-style Transformer: MAE 0.1185
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM quantile tau=0.5: MAE 0.1114
+House 5
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\src\refit_study.py:85: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  d, mo = idx.dayofweek.to_numpy(), idx.month.to_numpy()
+  audit: {"train": {"start": "2013-09-26 10:00:00", "end": "2014-12-24 05:00:00", "hours": 10892, "hours_imputed": 878, "pct_imputed": 8.061, "longest_imputed_gap_hours": 541}, "val": {"start": "2014-12-24 06:00:00", "end": "2015-03-31 11:00:00", "hours": 2334, "hours_imputed": 64, "pct_imputed": 2.742, "longest_imputed_gap_hours": 55}, "test": {"start": "2015-03-31 12:00:00", "end": "2015-07-06 17:00:00", "hours": 2334, "hours_imputed": 527, "pct_imputed": 22.579, "longest_imputed_gap_hours": 207}}
+  tuned Random forest: val MAE 0.2975 (120 s)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  tuned LightGBM: val MAE 0.2938 (21 s)
+  tuned XGBoost: val MAE 0.2990 (11 s)
+  tuned CatBoost: val MAE 0.2931 (452 s)
+  tuned GRU: val MAE 0.2960 (125 s)
+  tuned LSTM: val MAE 0.2988 (129 s)
+  tuned TCN: val MAE 0.2899 (271 s)
+  tuned PatchTST-style Transformer: val MAE 0.3069 (156 s)
+  test h=1 Naive: MAE 0.2483
+  test h=1 Seasonal naive: MAE 0.3247
+  test h=1 Random forest: MAE 0.2116
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM: MAE 0.2032
+  test h=1 XGBoost: MAE 0.2075
+  test h=1 CatBoost: MAE 0.1993
+  test h=1 GRU: MAE 0.2172
+  test h=1 LSTM: MAE 0.2138
+  test h=1 TCN: MAE 0.2104
+  test h=1 PatchTST-style Transformer: MAE 0.2167
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=1 LightGBM quantile tau=0.5: MAE 0.1873
+  test h=24 Naive: MAE 0.3247
+  test h=24 Seasonal naive: MAE 0.3247
+  test h=24 Random forest: MAE 0.2498
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM: MAE 0.2467
+  test h=24 XGBoost: MAE 0.2502
+  test h=24 CatBoost: MAE 0.2388
+  test h=24 GRU: MAE 0.2529
+  test h=24 LSTM: MAE 0.2508
+  test h=24 TCN: MAE 0.2466
+  test h=24 PatchTST-style Transformer: MAE 0.2476
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+C:\Users\ahamr\Desktop\Projects\Ongoing\Paper_Project\.venv-gpu\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  test h=24 LightGBM quantile tau=0.5: MAE 0.2338

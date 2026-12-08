@@ -1,62 +1,105 @@
-# Paper_Project
+# Household electricity load forecasting: gradient boosting, deep learning and peak-aware training
 
-**Predictive Analysis of Power Consumption in Residential Buildings Using Deep Learning**
+Code and results for the revised manuscript (revision of an IAES IJ-AI submission; the reviewer
+comments are in `revision/reviewer_comments_ijai.md`).
 
-Ahamed Rilwan Mohaaideen H, Guhankarthik A G, Marudhachalam R — Kumaraguru College of Technology.
-Abstract submitted to ICCMI 2026 (see `Abstracts/`).
+Author: [TODO: name, affiliation, ORCID]
 
-**Status: All 10 phases complete** — problem definition through full paper draft (see `Phases.txt`).
+The study compares ten forecasters (naive, seasonal naive, random forest, LightGBM, XGBoost,
+CatBoost, GRU, LSTM, TCN and a small PatchTST-style Transformer) for household load forecasting
+1, 3, 6 and 24 hours ahead. It also tests peak-aware training objectives (quantile, asymmetric and
+peak-weighted losses) that reduce the systematic under-prediction of demand peaks.
 
-A comparative study of short-term (next-hour) residential load forecasting from smart-meter data. It compares naive persistence, Random Forest, gradient boosting and a stacked LSTM on the UCI *Individual Household Electric Power Consumption* dataset (1,048,575 minute-level records).
-
-## Final Results (test set, mean ± std over 5 seeds)
-
-| Model | MAE (kW) | RMSE (kW) | R² | Train time (s) |
-|---|---|---|---|---|
-| Naive Persistence | 0.456 | 0.702 | 0.429 | — |
-| Random Forest | 0.391 ± 0.001 | 0.557 ± 0.001 | 0.641 ± 0.001 | 7.1 |
-| **Gradient Boosting** | **0.359 ± 0.000** | **0.524 ± 0.000** | **0.682 ± 0.000** | **0.8** |
-| LSTM | 0.372 ± 0.009 | 0.548 ± 0.007 | 0.653 ± 0.009 | 65.8 |
-
-Gradient boosting is significantly better than the LSTM on all 5 seeds (Diebold-Mariano test, p < 0.01) and trains about 86× faster. All learned models underestimate peak demand by about 0.45 kW. Details are in `phase_08_results_analysis/robustness_analysis.md`.
-
-## Project Structure
-
-The work is organized as a 10-phase research pipeline, one folder per phase:
-
-| Phase | Folder | Contents |
-|---|---|---|
-| 1 | `phase_01_problem_definition/` | Problem statement, objectives, scope & constraints |
-| 2 | `phase_02_dataset_selection/` | Dataset comparison, selection rationale, metadata |
-| 2.5 | `phase_02_5_dataset_validation/` | EDA notebook + findings |
-| 3 | `phase_03_data_understanding/` | Feature descriptions, target variable justification |
-| 4 | `phase_04_preprocessing_design/` | Cleaning, resampling, feature engineering, splitting, windowing |
-| 5 | `phase_05_model_selection_design/` | Baseline models, LSTM justification, comparison framework |
-| 6 | `phase_06_model_architecture_design/` | LSTM architecture, hyperparameters, training config |
-| 7 | `phase_07_training_evaluation_design/` | Evaluation metrics, validation plan, training strategy |
-| 8 | `phase_08_results_analysis/` | Final metrics, performance analysis, limitations |
-| 9 | `phase_09_paper_presentation/` | Abstract, full paper draft, slide outline, Q&A prep |
-
-## Code
-
-* `src/preprocess.py` — full Phase 4 pipeline (load → clean → resample → engineer → split → scale → window)
-* `src/models.py` — the Phase 6 `LSTMForecaster` (PyTorch)
-* `src/train.py` — trains the naive persistence baseline, Random Forest, and LSTM; writes all results to `results/`
-* `src/make_plots.py` — generates the loss curve, actual-vs-predicted, and baseline-comparison plots from `results/`
-* `src/experiments.py` — 5-seed runs of Random Forest, gradient boosting, and LSTM with timing and Diebold-Mariano tests; writes `results/robustness.json`
-
-## Reproducing the Results
-
-```bash
-cd src
-../.venv/Scripts/python.exe train.py       # trains all 3 models, writes results/
-../.venv/Scripts/python.exe make_plots.py  # generates plots from results/
-../.venv/Scripts/python.exe experiments.py # multi-seed comparison + significance tests
-```
-
-`results/metrics.json` holds the MAE/RMSE/R² for all three models; see `phase_08_results_analysis/results_summary.md` for the write-up.
+Every number in the manuscript comes from the scripts below. Nothing is estimated.
 
 ## Data
 
-* `datasets/household_power_consumption.csv` — primary dataset (selected, Phase 2)
-* `datasets/electricity_consumption_based_weather_dataset.csv` — alternative dataset considered and rejected (Phase 2, insufficient granularity); flagged in `paper_draft.md` as a candidate weather feature source for future work.
+UCI *Individual Household Electric Power Consumption* (Hebrail and Berard, 2006,
+doi:10.24432/C58K54). This is the full file: 2,075,259 minute rows, 16 Dec 2006 to 26 Nov 2010.
+
+```bash
+cd src
+../.venv/Scripts/python.exe download_data.py
+```
+
+The script checks the file. The expected SHA-256 is
+`4259c9d7ece5dbee9ab8d53682baac68d791c864f0f64a52b4043cb3b90894b7`. The raw file is not
+committed (`datasets/raw/` is in `.gitignore`).
+
+## Environments
+
+Results were produced with Python 3.13.14 on Windows 11 (10.0.26300). The hardware was an Intel
+Core Ultra 9 275HX (24 logical CPUs), 31.4 GB RAM and an NVIDIA GeForce RTX 5070 Ti Laptop GPU
+(12 GB).
+
+| Environment | Used for | Install |
+|---|---|---|
+| `.venv` | Stages 1-2 (CPU) | `pip install -r requirements.txt` (torch CPU build, see file) |
+| `.venv-gpu` | Stages 3-6 (neural models on CUDA 12.8) | see `requirements-gpu.txt` |
+
+The two environments use different PyTorch versions (2.15.0 CPU and 2.11.0+cu128). The GRU
+baseline gave the same validation MAE in both (0.3604 vs 0.3607 kW).
+
+## Pipeline (leakage-free)
+
+`src/pipeline.py`, shared by every stage:
+
+1. Load the minutes and regrid them to a complete minute index.
+2. Compute hourly means. An hour with fewer than 30 observed minutes is set to missing.
+3. Split chronologically 70/15/15 (train / validation / test), **before** imputation.
+4. Forward-fill causally inside each split, seeded only by earlier data.
+5. Build calendar features: hour, day-of-week and month (sin/cos), a weekend flag, and French
+   public holidays.
+6. Fit scalers on training rows only.
+
+Imputed hours can appear as inputs but are never used as targets.
+
+## Scripts (run from `src/`)
+
+| Script | Stage | Output |
+|---|---|---|
+| `download_data.py` | data | `datasets/raw/` |
+| `stage1.py` | audit, input-window test, tree input representation | `results/stage1/` |
+| `stage2.py` | equal-budget Optuna tuning (50 TPE trials per model) | `results/stage2/` |
+| `stage3.py` | peak-aware objectives for LightGBM and GRU | `results/stage3/` |
+| `stage4.py` | test set at 1/3/6/24 h, DM tests, load regimes, rolling origin, data scaling, resolution | `results/stage4/` |
+| `stage5.py` | SHAP (LightGBM), permutation importance, feature ablation | `results/stage5/`, `results/figures/` |
+| `timing.py` | controlled timing protocol (CPU and GPU) | `results/stage6/` |
+| `refit_study.py` | second dataset: REFIT Houses 1-5 (Zenodo 5063428, CC BY 4.0), same protocol, 1 h and 24 h | `results/refit/house{N}/` |
+| `save_splits.py` | exact target timestamps of every split | `results/splits/` |
+| `dm_tests.py` | standalone Diebold-Mariano tests on saved predictions | console |
+| `make_figures.py` | manuscript figures (300 dpi) from saved results | `results/figures/` |
+| `build_manuscript.py` | Word manuscript on the IJ-AI template; all tables computed from result files | `revision/Manuscript_IJAI.docx`, `manuscript_numbers.json` |
+| `build_response.py` | point-by-point response to reviewers | `revision/Response_to_Reviewers.docx` |
+
+For example:
+
+```bash
+cd src
+../.venv/Scripts/python.exe stage1.py
+../.venv/Scripts/python.exe stage2.py --trials 50
+../.venv-gpu/Scripts/python.exe stage3.py
+../.venv-gpu/Scripts/python.exe stage4.py
+../.venv-gpu/Scripts/python.exe stage5.py
+FORECAST_DEVICE=cpu  ../.venv-gpu/Scripts/python.exe timing.py
+FORECAST_DEVICE=cuda ../.venv-gpu/Scripts/python.exe timing.py
+../.venv/Scripts/python.exe save_splits.py
+../.venv/Scripts/python.exe dm_tests.py --h 1 --a LightGBM --b GRU
+```
+
+Every stage writes its configuration, library versions, seeds and wall-clock timings to a
+`run_log.json` (or to the result file itself).
+
+The random seeds are:
+
+- Optuna TPE sampler: 0.
+- Final fits: seeds 0, 1 and 2.
+- Rolling origin: seed 0.
+
+## Legacy code
+
+`src/preprocess.py`, `models.py`, `train.py`, `experiments.py`, `make_plots.py`,
+`make_comparison_plots.py`, `run.bat` and `run.sh` belong to the original submission. That
+version used a truncated 1,048,575-row copy of the data, imputed before splitting and had no
+tuning. Its results are superseded and must not be cited. The `phase_*` folders are the original
+planning notes.

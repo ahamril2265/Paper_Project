@@ -1,0 +1,63 @@
+{
+  "model": "LightGBM",
+  "search_space": "representation {flat, lag}; learning_rate 0.01-0.2 (log); num_leaves 15-255 (log); min_child_samples 5-100 (log); subsample 0.5-1; colsample_bytree 0.3-1; reg_lambda 1e-3-10 (log); n_estimators up to 3000 with early stopping (100)",
+  "n_trials": 2,
+  "n_pruned": 0,
+  "best_trial": 0,
+  "best_tuning_val_MAE": 0.3553056985700623,
+  "best_params": {
+    "representation": "lag",
+    "learning_rate": 0.060843366042818384,
+    "num_leaves": 69,
+    "min_child_samples": 17,
+    "subsample": 0.8229470565333281,
+    "colsample_bytree": 0.6063110478838847,
+    "reg_lambda": 3.6905577292137624
+  },
+  "final": [
+    {
+      "seed": 0,
+      "MAE": 0.3553056985700623,
+      "RMSE": 0.5109573341080949,
+      "R2": 0.6680439295843423,
+      "WAPE_pct": 28.483123773712343,
+      "bias": 0.020391478006203223,
+      "peak_MAE": 0.5738132675020173,
+      "peak_bias": -0.3898544619313862,
+      "n": 5102,
+      "best_iteration": 91,
+      "train_s": 0.44961980000152835,
+      "infer_s": 0.0028079000003344845
+    },
+    {
+      "seed": 1,
+      "MAE": 0.350670203609007,
+      "RMSE": 0.5105915651109935,
+      "R2": 0.6685190212284067,
+      "WAPE_pct": 28.11151876636366,
+      "bias": 0.012881407434500346,
+      "peak_MAE": 0.5768700555769131,
+      "peak_bias": -0.37716437399904945,
+      "n": 5102,
+      "best_iteration": 102,
+      "train_s": 0.4724309999983234,
+      "infer_s": 0.0035912000021198764
+    },
+    {
+      "seed": 2,
+      "MAE": 0.3513890854862182,
+      "RMSE": 0.5083973845182727,
+      "R2": 0.6713618662470922,
+      "WAPE_pct": 28.16914801793404,
+      "bias": 0.01707881089474905,
+      "peak_MAE": 0.5689753850471705,
+      "peak_bias": -0.3826387118920076,
+      "n": 5102,
+      "best_iteration": 91,
+      "train_s": 0.4799179000001459,
+      "infer_s": 0.002649800000654068
+    }
+  ],
+  "tuning_wall_s": 1.6535250000000001,
+  "model_wall_s": 3.0719534999989264
+}

@@ -1,0 +1,359 @@
+[
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Naive",
+    "seed": 0,
+    "DM": -22.787713662764194,
+    "p": 2.0159728610386624e-109
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Naive",
+    "seed": 1,
+    "DM": -22.74544219333012,
+    "p": 4.827996176464332e-109
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Naive",
+    "seed": 2,
+    "DM": -22.708438326023053,
+    "p": 1.0359011209761595e-108
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Seasonal naive",
+    "seed": 0,
+    "DM": -14.367743865158348,
+    "p": 6.749752731332694e-46
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Seasonal naive",
+    "seed": 1,
+    "DM": -14.360995341072362,
+    "p": 7.411510090747379e-46
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Seasonal naive",
+    "seed": 2,
+    "DM": -14.256243653797789,
+    "p": 3.1489695891346104e-45
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Random forest",
+    "seed": 0,
+    "DM": -8.79463134144228,
+    "p": 1.946820802587135e-18
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Random forest",
+    "seed": 1,
+    "DM": -8.821811103225867,
+    "p": 1.5334212021464935e-18
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "Random forest",
+    "seed": 2,
+    "DM": -8.655157152157024,
+    "p": 6.554314421523556e-18
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM",
+    "seed": 0,
+    "DM": -7.033037960492398,
+    "p": 2.294305275906936e-12
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM",
+    "seed": 1,
+    "DM": -6.9895104373520995,
+    "p": 3.12223126291362e-12
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM",
+    "seed": 2,
+    "DM": -7.422236943875653,
+    "p": 1.346939419357219e-13
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "XGBoost",
+    "seed": 0,
+    "DM": -7.648197242744286,
+    "p": 2.4309464319054892e-14
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "XGBoost",
+    "seed": 1,
+    "DM": -7.4738149323644665,
+    "p": 9.151142763041157e-14
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "XGBoost",
+    "seed": 2,
+    "DM": -7.816191523964185,
+    "p": 6.596342911535686e-15
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "CatBoost",
+    "seed": 0,
+    "DM": -6.706552231210901,
+    "p": 2.214276002111274e-11
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "CatBoost",
+    "seed": 1,
+    "DM": -6.996059994348989,
+    "p": 2.981125626833032e-12
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "CatBoost",
+    "seed": 2,
+    "DM": -6.95398740423666,
+    "p": 4.009501827574876e-12
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU",
+    "seed": 0,
+    "DM": -8.909830330845432,
+    "p": 7.044968680222133e-19
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU",
+    "seed": 1,
+    "DM": -6.364240299847573,
+    "p": 2.1386700534728088e-10
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU",
+    "seed": 2,
+    "DM": -7.223806427560835,
+    "p": 5.820257483254379e-13
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LSTM",
+    "seed": 0,
+    "DM": -6.828225838845887,
+    "p": 9.62627826885647e-12
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LSTM",
+    "seed": 1,
+    "DM": -6.509269416494617,
+    "p": 8.294435039988833e-11
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LSTM",
+    "seed": 2,
+    "DM": -10.051737345740285,
+    "p": 1.5116340529801987e-23
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "TCN",
+    "seed": 0,
+    "DM": -8.49029304198619,
+    "p": 2.6879500501978848e-17
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "TCN",
+    "seed": 1,
+    "DM": -8.194707594736647,
+    "p": 3.1648715879367825e-16
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "TCN",
+    "seed": 2,
+    "DM": -7.099227989019069,
+    "p": 1.4310856235145468e-12
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "PatchTST-style Transformer",
+    "seed": 0,
+    "DM": -8.104966361185637,
+    "p": 6.582535778345288e-16
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "PatchTST-style Transformer",
+    "seed": 1,
+    "DM": -9.717865767767334,
+    "p": 3.9741384682919648e-22
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "PatchTST-style Transformer",
+    "seed": 2,
+    "DM": -9.876744094389386,
+    "p": 8.496563015607023e-23
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM asymmetric alpha=2",
+    "seed": 0,
+    "DM": -12.582708606240207,
+    "p": 9.155621939112613e-36
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM asymmetric alpha=2",
+    "seed": 1,
+    "DM": -12.099248706465326,
+    "p": 3.106157590891088e-33
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM asymmetric alpha=2",
+    "seed": 2,
+    "DM": -12.935234139262233,
+    "p": 1.1446106262056676e-37
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM asymmetric alpha=4",
+    "seed": 0,
+    "DM": -15.93502471722237,
+    "p": 8.497076529794814e-56
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM asymmetric alpha=4",
+    "seed": 1,
+    "DM": -15.94157999388674,
+    "p": 7.690031536610368e-56
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM asymmetric alpha=4",
+    "seed": 2,
+    "DM": -16.024159879270034,
+    "p": 2.180570328455138e-56
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM peak-weighted beta=4",
+    "seed": 0,
+    "DM": -11.775417038813012,
+    "p": 1.3666376702524332e-31
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM peak-weighted beta=4",
+    "seed": 1,
+    "DM": -11.31010078178432,
+    "p": 2.656193553089065e-29
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "LightGBM peak-weighted beta=4",
+    "seed": 2,
+    "DM": -11.062217901327818,
+    "p": 4.057109271932919e-28
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU quantile tau=0.5",
+    "seed": 0,
+    "DM": -5.514553811670702,
+    "p": 3.673148432405956e-08
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU quantile tau=0.5",
+    "seed": 1,
+    "DM": -5.543963676882269,
+    "p": 3.109437104594934e-08
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU quantile tau=0.5",
+    "seed": 2,
+    "DM": -4.6466260460247,
+    "p": 3.461092963162117e-06
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU asymmetric alpha=2",
+    "seed": 0,
+    "DM": -10.575186251934566,
+    "p": 7.290348669286491e-26
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU asymmetric alpha=2",
+    "seed": 1,
+    "DM": -10.106762467814358,
+    "p": 8.732089002308694e-24
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU asymmetric alpha=2",
+    "seed": 2,
+    "DM": -11.07482440270998,
+    "p": 3.5366923430931113e-28
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU asymmetric alpha=4",
+    "seed": 0,
+    "DM": -11.614954371731098,
+    "p": 8.601937080446405e-31
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU asymmetric alpha=4",
+    "seed": 1,
+    "DM": -13.421549425563832,
+    "p": 2.2586156307531586e-40
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU asymmetric alpha=4",
+    "seed": 2,
+    "DM": -13.977951894059306,
+    "p": 1.4023588151117384e-43
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU peak-weighted beta=4",
+    "seed": 0,
+    "DM": -13.537395608867218,
+    "p": 4.965731809140298e-41
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU peak-weighted beta=4",
+    "seed": 1,
+    "DM": -12.239433118373942,
+    "p": 5.860591316644924e-34
+  },
+  {
+    "best": "LightGBM quantile tau=0.5",
+    "other": "GRU peak-weighted beta=4",
+    "seed": 2,
+    "DM": -13.528876657704366,
+    "p": 5.553119284559991e-41
+  }
+]

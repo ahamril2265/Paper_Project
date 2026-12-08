@@ -1,0 +1,17 @@
+{
+  "model": "XGBoost",
+  "n_trials": 50,
+  "n_pruned": 0,
+  "best_trial": 49,
+  "best_val_MAE": 0.20400021033628551,
+  "best_params": {
+    "representation": "lag",
+    "learning_rate": 0.03742787487624152,
+    "max_depth": 4,
+    "min_child_weight": 8.474751187900301,
+    "subsample": 0.58630197192591,
+    "colsample_bytree": 0.7924675427933445,
+    "reg_lambda": 5.618531360065896
+  },
+  "wall_s": 8.947038300015265
+}

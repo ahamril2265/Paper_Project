@@ -1,0 +1,60 @@
+{
+  "raw": {
+    "file": "CLEAN_House2.csv",
+    "raw_rows": 5733526,
+    "duplicate_timestamps_dropped": 0,
+    "aggregate_exact_zero_readings_set_missing": 75,
+    "first_timestamp": "2013-09-17 22:08:11",
+    "last_timestamp": "2015-05-28 08:05:43",
+    "minutes_total": 889078,
+    "minutes_missing": 218914,
+    "minutes_missing_pct": 24.623,
+    "channels": [
+      "Aggregate",
+      "Appliance1",
+      "Appliance2",
+      "Appliance3",
+      "Appliance4",
+      "Appliance5",
+      "Appliance6",
+      "Appliance7",
+      "Appliance8",
+      "Appliance9"
+    ]
+  },
+  "hourly": {
+    "freq": "1h",
+    "leading_periods_dropped": 0,
+    "hours_total": 14819,
+    "hours_fully_observed": 10787,
+    "hours_partial_kept": 419,
+    "hours_set_missing": 3613
+  },
+  "splits": {
+    "train": {
+      "start": "2013-09-17 22:00:00",
+      "end": "2014-11-24 02:00:00",
+      "hours": 10373,
+      "hours_imputed": 3114,
+      "pct_imputed": 30.02,
+      "longest_imputed_gap_hours": 1489
+    },
+    "val": {
+      "start": "2014-11-24 03:00:00",
+      "end": "2015-02-24 17:00:00",
+      "hours": 2223,
+      "hours_imputed": 85,
+      "pct_imputed": 3.824,
+      "longest_imputed_gap_hours": 58
+    },
+    "test": {
+      "start": "2015-02-24 18:00:00",
+      "end": "2015-05-28 08:00:00",
+      "hours": 2223,
+      "hours_imputed": 414,
+      "pct_imputed": 18.623,
+      "longest_imputed_gap_hours": 207
+    }
+  },
+  "load_seconds": 1.9
+}

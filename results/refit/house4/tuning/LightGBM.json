@@ -1,0 +1,17 @@
+{
+  "model": "LightGBM",
+  "n_trials": 50,
+  "n_pruned": 0,
+  "best_trial": 41,
+  "best_val_MAE": 0.09866927519922168,
+  "best_params": {
+    "representation": "lag",
+    "learning_rate": 0.09518880005069828,
+    "num_leaves": 15,
+    "min_child_samples": 100,
+    "subsample": 0.5707298199423401,
+    "colsample_bytree": 0.9694622805219578,
+    "reg_lambda": 5.716968266815547
+  },
+  "wall_s": 10.626616900030058
+}

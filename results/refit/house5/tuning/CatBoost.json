@@ -1,0 +1,15 @@
+{
+  "model": "CatBoost",
+  "n_trials": 50,
+  "n_pruned": 0,
+  "best_trial": 38,
+  "best_val_MAE": 0.2930989917354283,
+  "best_params": {
+    "representation": "flat",
+    "learning_rate": 0.06154085377992409,
+    "depth": 4,
+    "l2_leaf_reg": 15.42043832716865,
+    "rsm": 0.4943911942105662
+  },
+  "wall_s": 452.09105629999976
+}

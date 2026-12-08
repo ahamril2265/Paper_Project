@@ -1,0 +1,263 @@
+[
+  {
+    "freq": "15min",
+    "window_steps": 96,
+    "model": "Naive",
+    "n_test": 19921,
+    "audit": {
+      "freq": "15min",
+      "leading_periods_dropped": 1,
+      "hours_total": 138351,
+      "hours_fully_observed": 136551,
+      "hours_partial_kept": 73,
+      "hours_set_missing": 1727
+    },
+    "runs": [
+      {
+        "seed": null,
+        "MAE": 0.2922108617350222,
+        "RMSE": 0.4938870991542596,
+        "R2": 0.6208060807402361,
+        "WAPE_pct": 30.544735711110512,
+        "bias": -2.873349731439196e-05,
+        "peak_MAE": 0.5325126916047214,
+        "peak_bias": -0.1847908572054326,
+        "n": 19921
+      }
+    ]
+  },
+  {
+    "freq": "15min",
+    "window_steps": 96,
+    "model": "LightGBM",
+    "n_test": 19921,
+    "audit": {
+      "freq": "15min",
+      "leading_periods_dropped": 1,
+      "hours_total": 138351,
+      "hours_fully_observed": 136551,
+      "hours_partial_kept": 73,
+      "hours_set_missing": 1727
+    },
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.21957568282139908,
+        "RMSE": 0.3670004480406095,
+        "R2": 0.7906180745937164,
+        "WAPE_pct": 22.952196781952917,
+        "bias": 0.004640897084309479,
+        "peak_MAE": 0.380045901911865,
+        "peak_bias": -0.18980982052271045,
+        "n": 19921,
+        "best_iteration": 1173,
+        "train_s": 248.09031750000577,
+        "infer_s": 0.21016689999669325
+      }
+    ]
+  },
+  {
+    "freq": "15min",
+    "window_steps": 96,
+    "model": "GRU",
+    "n_test": 19921,
+    "audit": {
+      "freq": "15min",
+      "leading_periods_dropped": 1,
+      "hours_total": 138351,
+      "hours_fully_observed": 136551,
+      "hours_partial_kept": 73,
+      "hours_set_missing": 1727
+    },
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.2720828548862686,
+        "RMSE": 0.4416351827172149,
+        "R2": 0.6967971157415289,
+        "WAPE_pct": 28.44075967840538,
+        "bias": -0.029013251436969593,
+        "peak_MAE": 0.5009461403948207,
+        "peak_bias": -0.31954563325235963,
+        "n": 19921,
+        "train_s": 11.355798700002197,
+        "infer_s": 0.2323328999991645,
+        "epochs": 1
+      }
+    ]
+  },
+  {
+    "freq": "30min",
+    "window_steps": 48,
+    "model": "Naive",
+    "n_test": 9961,
+    "audit": {
+      "freq": "30min",
+      "leading_periods_dropped": 1,
+      "hours_total": 69176,
+      "hours_fully_observed": 68240,
+      "hours_partial_kept": 74,
+      "hours_set_missing": 862
+    },
+    "runs": [
+      {
+        "seed": null,
+        "MAE": 0.3433854966663116,
+        "RMSE": 0.5458506714243089,
+        "R2": 0.4875286613617654,
+        "WAPE_pct": 35.891222387093975,
+        "bias": -5.7183013753640274e-05,
+        "peak_MAE": 0.5916694371083485,
+        "peak_bias": -0.24297259609394886,
+        "n": 9961
+      }
+    ]
+  },
+  {
+    "freq": "30min",
+    "window_steps": 48,
+    "model": "LightGBM",
+    "n_test": 9961,
+    "audit": {
+      "freq": "30min",
+      "leading_periods_dropped": 1,
+      "hours_total": 69176,
+      "hours_fully_observed": 68240,
+      "hours_partial_kept": 74,
+      "hours_set_missing": 862
+    },
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.2614204488582419,
+        "RMSE": 0.41266544465989663,
+        "R2": 0.7071008634369316,
+        "WAPE_pct": 27.32409946720267,
+        "bias": 0.0071857100430268,
+        "peak_MAE": 0.434288863129835,
+        "peak_bias": -0.25807480699046775,
+        "n": 9961,
+        "best_iteration": 959,
+        "train_s": 39.267385099999956,
+        "infer_s": 0.0594513999967603
+      }
+    ]
+  },
+  {
+    "freq": "30min",
+    "window_steps": 48,
+    "model": "GRU",
+    "n_test": 9961,
+    "audit": {
+      "freq": "30min",
+      "leading_periods_dropped": 1,
+      "hours_total": 69176,
+      "hours_fully_observed": 68240,
+      "hours_partial_kept": 74,
+      "hours_set_missing": 862
+    },
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.31441049975677415,
+        "RMSE": 0.4798606694089737,
+        "R2": 0.6039480146859093,
+        "WAPE_pct": 32.86270759004607,
+        "bias": -0.05169741370727057,
+        "peak_MAE": 0.556199428590748,
+        "peak_bias": -0.4135989893022107,
+        "n": 9961,
+        "train_s": 2.5534907000037492,
+        "infer_s": 0.05626789999951143,
+        "epochs": 1
+      }
+    ]
+  },
+  {
+    "freq": "1h",
+    "window_steps": 24,
+    "model": "Naive",
+    "n_test": 4981,
+    "audit": {
+      "freq": "1h",
+      "leading_periods_dropped": 0,
+      "hours_total": 34589,
+      "hours_fully_observed": 34085,
+      "hours_partial_kept": 72,
+      "hours_set_missing": 432
+    },
+    "runs": [
+      {
+        "seed": null,
+        "MAE": 0.38845306647530115,
+        "RMSE": 0.5877611622028676,
+        "R2": 0.3189027634972996,
+        "WAPE_pct": 40.60319641571395,
+        "bias": -9.333467175266009e-05,
+        "peak_MAE": 0.6436268493248424,
+        "peak_bias": -0.3290845078747553,
+        "n": 4981
+      }
+    ]
+  },
+  {
+    "freq": "1h",
+    "window_steps": 24,
+    "model": "LightGBM",
+    "n_test": 4981,
+    "audit": {
+      "freq": "1h",
+      "leading_periods_dropped": 0,
+      "hours_total": 34589,
+      "hours_fully_observed": 34085,
+      "hours_partial_kept": 72,
+      "hours_set_missing": 432
+    },
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.2977813324115753,
+        "RMSE": 0.43704112002530954,
+        "R2": 0.6234245983392867,
+        "WAPE_pct": 31.125700817730497,
+        "bias": 0.0024444321006976025,
+        "peak_MAE": 0.48105349342057646,
+        "peak_bias": -0.34225213621711714,
+        "n": 4981,
+        "best_iteration": 908,
+        "train_s": 12.294369299997925,
+        "infer_s": 0.030721399998583365
+      }
+    ]
+  },
+  {
+    "freq": "1h",
+    "window_steps": 24,
+    "model": "GRU",
+    "n_test": 4981,
+    "audit": {
+      "freq": "1h",
+      "leading_periods_dropped": 0,
+      "hours_total": 34589,
+      "hours_fully_observed": 34085,
+      "hours_partial_kept": 72,
+      "hours_set_missing": 432
+    },
+    "runs": [
+      {
+        "seed": 0,
+        "MAE": 0.360999101936872,
+        "RMSE": 0.5091246892071686,
+        "R2": 0.4889590956880344,
+        "WAPE_pct": 37.733560903093384,
+        "bias": 0.01965875236249673,
+        "peak_MAE": 0.5599058225387736,
+        "peak_bias": -0.36700932195893654,
+        "n": 4981,
+        "train_s": 1.324774200002139,
+        "infer_s": 0.01748599999700673,
+        "epochs": 1
+      }
+    ]
+  }
+]
