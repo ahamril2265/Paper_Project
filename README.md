@@ -3,7 +3,7 @@
 Code and results for the revised manuscript (revision of an IAES IJ-AI submission; the reviewer
 comments are in `revision/reviewer_comments_ijai.md`).
 
-Author: [TODO: name, affiliation, ORCID]
+Author: Ahamed Rilwan Mohaaideen, Department of Electrical and Electronics Engineering, Kumaraguru College of Technology, Coimbatore, India. [TODO: ORCID]
 
 The study compares ten forecasters (naive, seasonal naive, random forest, LightGBM, XGBoost,
 CatBoost, GRU, LSTM, TCN and a small PatchTST-style Transformer) for household load forecasting

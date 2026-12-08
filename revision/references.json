@@ -1,5 +1,5 @@
 {
- "_note": "Every DOI below was resolved against Crossref (DataCite for the dataset) on 2026-12-03. Entries marked verify=false have no DOI and were NOT checked online; their page numbers come from memory and must be checked before submission. Author lists for kong2019 and wang2019pinball expanded from Crossref (IJ-AI: list all authors up to six). Months come from revision/template/crossref_authors.json. murray2017 (Crossref) and refit2016 (DataCite) added and resolved on 2026-12-08.",
+ "_note": "Every DOI below was resolved against Crossref (DataCite for the dataset) on 2026-12-03. Entries marked verify=false have no DOI and were NOT checked online; their page numbers come from memory and must be checked before submission. Author lists for kong2019 and wang2019pinball expanded from Crossref (IJ-AI: list all authors up to six). Months come from revision/template/crossref_authors.json. murray2017 (Crossref) and refit2016 (DataCite) added and resolved on 2026-12-08. 2026-12-08: all 34 checked online (Crossref/DataCite titles+years; NeurIPS BibTeX for LightGBM and CatBoost, whose unverifiable page numbers were removed; arXiv DOIs added for TCN and PatchTST).",
  "hebrail2006": {
   "text": "G. Hebrail and A. Berard, \"Individual household electric power consumption,\" UCI Machine Learning Repository, 2006",
   "doi": "10.24432/C58K54"
@@ -77,18 +77,18 @@
   "doi": "10.1023/A:1010933404324"
  },
  "ke2017": {
-  "text": "G. Ke et al., \"LightGBM: A highly efficient gradient boosting decision tree,\" in Adv. Neural Inf. Process. Syst., vol. 30, pp. 3146-3154, 2017",
+  "text": "G. Ke et al., \"LightGBM: A highly efficient gradient boosting decision tree,\" in Adv. Neural Inf. Process. Syst., vol. 30, 2017. [Online]. Available: https://proceedings.neurips.cc/paper_files/paper/2017/file/6449f44a102fde848669bdd9eb6b76fa-Paper.pdf",
   "doi": null,
-  "verify": false
+  "verified": "NeurIPS page and BibTeX 2026-12-08; no DOI, no page numbers in official BibTeX"
  },
  "chen2016": {
   "text": "T. Chen and C. Guestrin, \"XGBoost: A scalable tree boosting system,\" in Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Min., pp. 785-794, 2016",
   "doi": "10.1145/2939672.2939785"
  },
  "prokhorenkova2018": {
-  "text": "L. Prokhorenkova, G. Gusev, A. Vorobev, A. V. Dorogush, and A. Gulin, \"CatBoost: Unbiased boosting with categorical features,\" in Adv. Neural Inf. Process. Syst., vol. 31, pp. 6638-6648, 2018",
+  "text": "L. Prokhorenkova, G. Gusev, A. Vorobev, A. V. Dorogush, and A. Gulin, \"CatBoost: Unbiased boosting with categorical features,\" in Adv. Neural Inf. Process. Syst., vol. 31, 2018. [Online]. Available: https://proceedings.neurips.cc/paper_files/paper/2018/file/14491b756b3a51daac41c24863285549-Paper.pdf",
   "doi": null,
-  "verify": false
+  "verified": "NeurIPS page and BibTeX 2026-12-08"
  },
  "hochreiter1997": {
   "text": "S. Hochreiter and J. Schmidhuber, \"Long short-term memory,\" Neural Comput., vol. 9, no. 8, pp. 1735-1780, 1997",
@@ -100,12 +100,12 @@
  },
  "bai2018": {
   "text": "S. Bai, J. Z. Kolter, and V. Koltun, \"An empirical evaluation of generic convolutional and recurrent networks for sequence modeling,\" arXiv:1803.01271, 2018",
-  "doi": null,
+  "doi": "10.48550/arXiv.1803.01271",
   "verify": false
  },
  "nie2023": {
-  "text": "Y. Nie, N. H. Nguyen, P. Sinthong, and J. Kalagnanam, \"A time series is worth 64 words: Long-term forecasting with transformers,\" in Proc. Int. Conf. Learn. Represent. (ICLR), 2023",
-  "doi": null,
+  "text": "Y. Nie, N. H. Nguyen, P. Sinthong, and J. Kalagnanam, \"A time series is worth 64 words: Long-term forecasting with transformers,\" in Proc. Int. Conf. Learn. Represent. (ICLR), 2023, arXiv:2211.14730",
+  "doi": "10.48550/arXiv.2211.14730",
   "verify": false
  },
  "akiba2019": {

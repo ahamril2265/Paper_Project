@@ -50,7 +50,7 @@ R = {
            "Current intensity, hour of day, sub-meter 3 and the load history dominate. We explain why intensity is redundant "
            "with the load history.",
            "Sections 2.7, 3.5, 3.7; Figures 7, 8; Table 6"),
-    "D7": ("All code is now organised as one script per stage and will be released [TODO: repository URL/DOI]. It includes "
+    "D7": ("All code is now organised as one script per stage and is released at https://github.com/ahamril2265/Paper_Project. It includes "
            "the leakage-free preprocessing, Optuna search spaces and best hyperparameters, seeds (sampler 0; final fits 0-2), "
            "exact timestamps of every split, saved test predictions, and a standalone Diebold-Mariano script.",
            "Data availability; README"),
@@ -59,7 +59,7 @@ R = {
            "numbers are not directly comparable.",
            "Sections 1, 3.9; Table 9"),
     "D9": ("The reference list now has 34 entries, most of them journal articles from 2019-2026, with DOIs wherever one "
-           "exists. Four conference or preprint sources (LightGBM, CatBoost, TCN, PatchTST) have no DOI.",
+           "exists. The two NeurIPS papers (LightGBM, CatBoost) have no DOI and are cited with their proceedings URL; TCN and PatchTST carry arXiv DOIs. All 34 were checked against Crossref, DataCite or the publisher page.",
            "References"),
     "D10": ("[TODO: author to supply biography, e-mail, ORCID, Scopus, Google Scholar and WoS links, and photograph.]",
             "Author biography"),

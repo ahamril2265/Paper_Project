@@ -235,11 +235,9 @@ def t_literature(T):
     lg = test_row(T, 1, "LightGBM")["runs"]
     q = test_row(T, 1, "LightGBM quantile tau=0.5")["runs"]
     return ("Table 9. Published results on the same dataset. Protocols differ (resolution, split, preprocessing, "
-            "metric definitions), so the values are not directly comparable. [TODO] marks values the author must check "
-            "in the original paper.",
+            "metric definitions), so the values are not directly comparable.",
             ["Study", "Resolution and split", "Best model", "MAE (kW)", "RMSE (kW)", "Notes"],
-            [["Kim and Cho [@kim2019]", "[TODO verify]", "CNN-LSTM", "[TODO verify]", "[TODO verify]", "[TODO verify]"],
-             ["Nathan and Pathmanaban [@nathan2026]", "Hourly", "CNN-LSTM", "0.3214", "0.4766",
+            [["Nathan and Pathmanaban [@nathan2026]", "Hourly", "CNN-LSTM", "0.3214", "0.4766",
               "Asymmetric loss for transformers; peak = load > 2.0 kW"],
              ["Abbas et al. [@abbas2026]", "Hourly", "CNN-Transformer", "0.1555", "0.2143", "Different preprocessing and split"],
              ["This study", "Hourly, chronological 70/15/15, leakage-free", "LightGBM", f(ms(lg, "MAE")[0], d=4),
@@ -269,6 +267,9 @@ def fig_pipeline():
 
 # ------------------------------------------------------------------ IJ-AI template assembly
 TEMPLATE = REV / "template" / "ijai_template.docx"      # https://iaescore.com/gfa/ijai.docx
+AUTHOR = "Ahamed Rilwan Mohaaideen"
+AFFIL = "Department of Electrical and Electronics Engineering (student contribution), Kumaraguru College of Technology, Coimbatore, India"
+EMAIL = "ahamril2265@gmail.com"
 TITLE_SHORT = "Peak-aware gradient boosting and deep learning for household load forecasting"
 MONTHS = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "Jun.", "Jul.", "Aug.", "Sep.", "Oct.", "Nov.", "Dec."]
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
@@ -342,7 +343,7 @@ def ref_text(k, e, cr):
     if k in cr and len(cr[k]["date"]) > 1:            # IEEE: "Abbrev. Month, year"
         y, m = cr[k]["date"][0], cr[k]["date"][1]
         txt = re.sub(rf", {y}$", f", {MONTHS[m - 1]} {y}", txt)
-    return txt + (f", doi: {e['doi']}." if e.get("doi") else ". [TODO: no DOI; verify details].")
+    return txt + (f", doi: {e['doi']}." if e.get("doi") else ("" if e.get("verified") else ". [TODO: no DOI; verify details]") + ("" if e["text"].endswith(".pdf") else "."))
 
 
 def main():
@@ -388,9 +389,9 @@ def main():
     lines = src.splitlines()
     title = lines[0][2:].strip()
     set_par_text(title_p, title)
-    set_par_text(author_p, "[TODO: Author Full Name]")
+    set_par_text(author_p, AUTHOR)
     sup = aff_p.runs[0]
-    set_par_text(aff_p, "[TODO: Department, Faculty, University, City, Country]")
+    set_par_text(aff_p, AFFIL)
     abstract = src.split("## Abstract")[1].split("**Keywords:**")[0].strip()
     kw = [k.strip() for k in src.split("**Keywords:**")[1].split("\n")[0].split(";")]
     c = info.rows[0].cells[2]; set_par_text(c.paragraphs[0], "ABSTRACT")
@@ -398,12 +399,11 @@ def main():
     fill_lines(info.rows[2].cells[0], [k[0].upper() + k[1:] for k in kw])
     for q in info.rows[2].cells[0].paragraphs:
         q.alignment = WD_ALIGN_PARAGRAPH.LEFT
-    fill_lines(info.rows[4].cells[0], ["[TODO: Author Full Name]", "[TODO: Department, University]",
-                                       "[TODO: Address, City, Country]", "Email: [TODO]"])
+    info._tbl.remove(info.rows[4]._tr)          # no corresponding author (author's instruction)
     # running footer: short title (First Author)
     for p in doc.sections[0].footer.paragraphs:
         if p.text.strip():
-            set_par_text(p, f"{TITLE_SHORT} ([TODO: Author surname])")
+            set_par_text(p, f"{TITLE_SHORT} ({AUTHOR})")
 
     def new_par(model, text):
         el = deepcopy(model)
@@ -501,9 +501,9 @@ def main():
             for row in list(ct.rows)[2:]:
                 ct._tbl.remove(row._tr)
             cells = ct.rows[1].cells
-            set_par_text(cells[0].paragraphs[0], "[TODO: Author Full Name]")
+            set_par_text(cells[0].paragraphs[0], AUTHOR)
             roles = ["C", "M", "So", "Va", "Fo", "I", "R", "D", "O", "E", "Vi", "Su", "P", "Fu"]
-            done = {"C", "M", "So", "Va", "Fo", "I", "D", "O", "E", "Vi"}       # TODO author: confirm R, Su, P, Fu
+            done = {"C", "M", "So", "Va", "Fo", "I", "R", "D", "O", "E", "Vi", "P"}   # sole author; no supervisor named, no funding
             for j, role in enumerate(roles, 1):
                 cells[j].paragraphs[0].text = "✓" if role in done else ""
             new_par(body_model, "")
@@ -520,15 +520,16 @@ def main():
             p = text.paragraphs[0]
             runs = p.runs
             draw = [i for i, r in enumerate(runs) if r._r.xpath(".//w:drawing")]
-            runs[0].text = "[TODO: Author Full Name]"
+            runs[0].text = AUTHOR
             for r in runs[1:draw[0]]:
                 if not r._r.xpath(".//w:drawing"):
                     r.text = " " if r.text == " " else ""
             after = runs[draw[-1] + 1:]
-            after[0].text = (" [TODO: biography of 80-150 words: academic background, current position, research "
-                             "interests and notable work]. The four icons above must link to the author's Google Scholar, "
-                             "Scopus, Web of Science (Publons) and ORCID profiles [TODO]. The author can be contacted at "
-                             "email: [TODO].")
+            after[0].text = (f" is a student in the Department of Electrical and Electronics Engineering at Kumaraguru "
+                             "College of Technology, Coimbatore, India. This article is a student research contribution. "
+                             "The author's research interests include electricity load forecasting, machine learning for "
+                             "energy systems and the reproducible evaluation of forecasting models. "
+                             f"The author can be contacted at email: {EMAIL}.")
             for r in after[1:]:
                 r._r.getparent().remove(r._r)
             # icon links point to the template's example author: reset them to placeholders

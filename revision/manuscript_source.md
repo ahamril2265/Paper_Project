@@ -189,7 +189,7 @@ Generative AI was used in this work, as required to be disclosed by the journal 
 
 ## FUNDING INFORMATION
 
-[TODO: state the funding source and grant number, or "The author states no funding is involved."]
+The author states no funding is involved.
 
 ## AUTHOR CONTRIBUTIONS STATEMENT
 
@@ -203,7 +203,7 @@ The author states no conflict of interest.
 
 ## DATA AVAILABILITY
 
-The data that support the findings of this study are openly available in the UCI Machine Learning Repository at https://doi.org/10.24432/C58K54 [@hebrail2006] and in Zenodo at https://doi.org/10.5281/zenodo.5063428 [@refit2016]. The code, configuration files, run logs, split timestamps and saved predictions that support the findings are openly available in [TODO: repository name] at [TODO: URL/DOI].
+The data that support the findings of this study are openly available in the UCI Machine Learning Repository at https://doi.org/10.24432/C58K54 [@hebrail2006] and in Zenodo at https://doi.org/10.5281/zenodo.5063428 [@refit2016]. The code, configuration files, run logs, split timestamps and saved predictions that support the findings are openly available on GitHub at https://github.com/ahamril2265/Paper_Project.
 
 ## REFERENCES
 
